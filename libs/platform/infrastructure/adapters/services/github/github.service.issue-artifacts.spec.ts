@@ -33,16 +33,25 @@ describe('GithubService.getIssue: issue artifacts', () => {
 
     type Handler = (route: string, params: Record<string, any>) => unknown;
 
-    function serviceWith(data: Record<string, unknown>, handler: Handler) {
+    const debug = jest.fn();
+
+    function serviceWith(
+        data: Record<string, unknown>,
+        handler: Handler,
+        baseUrl?: string,
+    ) {
         const request = jest.fn(async (route: string, params: any) => {
             const result = await handler(route, params);
             return { data: result };
         });
         const octokit = {
             rest: { issues: { get: jest.fn().mockResolvedValue({ data }) } },
-            request,
+            request: Object.assign(request, {
+                endpoint: { DEFAULTS: baseUrl ? { baseUrl } : {} },
+            }),
         };
         const service = Object.create(GithubService.prototype) as GithubService;
+        (service as any).logger = { debug };
         (service as any).getAuthenticatedOctokit = async () => octokit;
         return { service, request };
     }
@@ -55,8 +64,29 @@ describe('GithubService.getIssue: issue artifacts', () => {
             includeArtifacts: true,
         });
 
-    const isList = (route: string) =>
-        /issues\/\{issue_number\}\/artifacts$/.test(route);
+    const TIMEOUT_MS = 10_000;
+    const signal = new AbortController().signal;
+    let timeoutSpy: jest.SpyInstance;
+    beforeEach(() => {
+        debug.mockClear();
+        timeoutSpy = jest.spyOn(AbortSignal, 'timeout').mockReturnValue(signal);
+    });
+    afterEach(() => {
+        timeoutSpy.mockRestore();
+    });
+
+    /** The one call the artifact list is read with, in full. */
+    const LIST_CALL = [
+        'GET /repos/{owner}/{repo}/issues/{issue_number}/artifacts',
+        {
+            owner: 'acme',
+            repo: 'web',
+            issue_number: 12,
+            per_page: 100,
+            headers: { 'X-GitHub-Api-Version': API_VERSION },
+            request: { signal },
+        },
+    ];
 
     const artifactsOf = (result: unknown) =>
         (result as { artifacts?: any[] } | null)?.artifacts;
@@ -73,30 +103,9 @@ describe('GithubService.getIssue: issue artifacts', () => {
             { number: 1, name: 'qa.md', content: 'Returns 422.' },
             { number: 2, name: 'product.md', content: 'Sign up by email.' },
         ]);
-        expect(unreadOf(result) ?? []).toEqual([]);
-        expect(request).toHaveBeenCalledTimes(1);
-        expect(request).toHaveBeenCalledWith(
-            'GET /repos/{owner}/{repo}/issues/{issue_number}/artifacts',
-            expect.objectContaining({
-                owner: 'acme',
-                repo: 'web',
-                issue_number: 12,
-                per_page: 100,
-            }),
-        );
-    });
-
-    it('sends the preview API version and a timeout only on the artifact call', async () => {
-        const { service, request } = serviceWith(issue(), () => [
-            item(1, 'qa.md', 'Returns 422.'),
-        ]);
-        await get(service);
-        expect(request).toHaveBeenCalledTimes(1);
-        const [, params] = request.mock.calls[0];
-        expect(params.headers).toMatchObject({
-            'X-GitHub-Api-Version': API_VERSION,
-        });
-        expect(params.request.signal).toBeInstanceOf(AbortSignal);
+        expect(unreadOf(result)).toBeUndefined();
+        expect(request.mock.calls).toEqual([LIST_CALL]);
+        expect(timeoutSpy).toHaveBeenCalledWith(TIMEOUT_MS);
     });
 
     it('does not call the artifacts API for any repository but the issue own', async () => {
@@ -116,11 +125,7 @@ describe('GithubService.getIssue: issue artifacts', () => {
         } finally {
             fetchSpy.mockRestore();
         }
-        expect(request).toHaveBeenCalledTimes(1);
-        const [route, params] = request.mock.calls[0];
-        expect(isList(route)).toBe(true);
-        expect(params).toMatchObject({ owner: 'acme', repo: 'web' });
-        expect(JSON.stringify(params)).not.toContain('other');
+        expect(request.mock.calls).toEqual([LIST_CALL]);
     });
 
     it.each([403, 500])(
@@ -131,9 +136,9 @@ describe('GithubService.getIssue: issue artifacts', () => {
             });
             const result = await get(service);
             expect(result?.number).toBe(12);
-            expect(artifactsOf(result) ?? []).toEqual([]);
+            expect(artifactsOf(result)).toBeUndefined();
             expect(unreadOf(result)).toEqual([
-                expect.objectContaining({ reason: 'list_failed', status }),
+                { reason: 'list_failed', status },
             ]);
         },
     );
@@ -146,19 +151,89 @@ describe('GithubService.getIssue: issue artifacts', () => {
         });
         const result = await get(service);
         expect(result?.number).toBe(12);
-        expect(unreadOf(result)).toEqual([
-            expect.objectContaining({ reason: 'list_failed' }),
-        ]);
+        expect(unreadOf(result)).toEqual([{ reason: 'list_failed' }]);
     });
 
-    it('treats a 404 on the artifact list as no artifacts: no note', async () => {
+    it('treats a 404 on the artifact list on github.com as no artifacts, without a note', async () => {
         const { service } = serviceWith(issue(), () => {
             throw httpError(404);
         });
         const result = await get(service);
         expect(result?.number).toBe(12);
-        expect(artifactsOf(result) ?? []).toEqual([]);
-        expect(unreadOf(result) ?? []).toEqual([]);
+        expect(artifactsOf(result)).toBeUndefined();
+        expect(unreadOf(result)).toBeUndefined();
+        expect(debug.mock.calls).toEqual([
+            [
+                {
+                    message:
+                        'GitHub issue has no artifacts (list returned 404)',
+                    context: 'GithubService',
+                    metadata: { issueNumber: 12 },
+                },
+            ],
+        ]);
+    });
+
+    it('does not call the artifacts API on a GitHub Enterprise Server base URL', async () => {
+        const { service, request } = serviceWith(
+            issue(),
+            () => [item(1, 'qa.md', 'Returns 422.')],
+            'https://ghe.example.com/api/v3',
+        );
+        const result = await get(service);
+        expect(result?.number).toBe(12);
+        expect(artifactsOf(result)).toBeUndefined();
+        expect(unreadOf(result)).toBeUndefined();
+        expect(request).not.toHaveBeenCalled();
+    });
+
+    it.each([
+        ['a 429', httpError(429)],
+        [
+            'a 403 with no quota left',
+            Object.assign(httpError(403), {
+                response: { headers: { 'x-ratelimit-remaining': '0' } },
+            }),
+        ],
+        [
+            'a 403 with a retry-after header (secondary rate limit)',
+            Object.assign(httpError(403), {
+                response: { headers: { 'retry-after': '60' } },
+            }),
+        ],
+    ])(
+        'rethrows %s, as getIssue does for the issue itself',
+        async (_label, error) => {
+            const { service } = serviceWith(issue(), () => {
+                throw error;
+            });
+            await expect(get(service)).rejects.toBe(error);
+        },
+    );
+
+    it('does not trust a message that claims a secondary rate limit', async () => {
+        const { service } = serviceWith(issue(), () => {
+            throw Object.assign(
+                new Error('You have exceeded a secondary rate limit'),
+                { status: 403 },
+            );
+        });
+        const result = await get(service);
+        expect(unreadOf(result)).toEqual([
+            { reason: 'list_failed', status: 403 },
+        ]);
+    });
+
+    it('still reports a 403 with quota left as unread', async () => {
+        const { service } = serviceWith(issue(), () => {
+            throw Object.assign(httpError(403), {
+                response: { headers: { 'x-ratelimit-remaining': '42' } },
+            });
+        });
+        const result = await get(service);
+        expect(unreadOf(result)).toEqual([
+            { reason: 'list_failed', status: 403 },
+        ]);
     });
 
     it('treats a list that is not an array as unread', async () => {
@@ -166,9 +241,7 @@ describe('GithubService.getIssue: issue artifacts', () => {
             unexpected: 'shape',
         }));
         const result = await get(service);
-        expect(unreadOf(result)).toEqual([
-            expect.objectContaining({ reason: 'invalid_payload' }),
-        ]);
+        expect(unreadOf(result)).toEqual([{ reason: 'invalid_payload' }]);
     });
 
     it('names an invalid or empty item as unread and keeps the valid ones', async () => {
@@ -183,9 +256,9 @@ describe('GithubService.getIssue: issue artifacts', () => {
             { number: 1, name: 'qa.md', content: 'Returns 422.' },
         ]);
         expect(unreadOf(result)).toEqual([
-            expect.objectContaining({ number: 2, name: 'empty.md' }),
-            expect.objectContaining({ name: 'bad.md' }),
-            expect.objectContaining({ number: 4, name: 'nobody.md' }),
+            { number: 2, name: 'empty.md', reason: 'invalid_payload' },
+            { name: 'bad.md', reason: 'invalid_payload' },
+            { number: 4, name: 'nobody.md', reason: 'invalid_payload' },
         ]);
     });
 
@@ -196,10 +269,14 @@ describe('GithubService.getIssue: issue artifacts', () => {
             ),
         );
         const result = await get(service);
-        expect(artifactsOf(result)).toHaveLength(100);
-        expect(unreadOf(result)).toEqual([
-            expect.objectContaining({ reason: 'may_have_more' }),
-        ]);
+        expect(artifactsOf(result)).toEqual(
+            Array.from({ length: 100 }, (_, i) => ({
+                number: i + 1,
+                name: `a${i + 1}.md`,
+                content: `Rule ${i + 1}.`,
+            })),
+        );
+        expect(unreadOf(result)).toEqual([{ reason: 'may_have_more' }]);
     });
 
     it('makes no artifact call unless the caller asks for them', async () => {
@@ -221,8 +298,8 @@ describe('GithubService.getIssue: issue artifacts', () => {
         const { service } = serviceWith(issue(), () => []);
         const result = await get(service);
         expect(result?.number).toBe(12);
-        expect(artifactsOf(result) ?? []).toEqual([]);
-        expect(unreadOf(result) ?? []).toEqual([]);
+        expect(artifactsOf(result)).toBeUndefined();
+        expect(unreadOf(result)).toBeUndefined();
     });
 
     it('does not read artifacts of a pull request', async () => {

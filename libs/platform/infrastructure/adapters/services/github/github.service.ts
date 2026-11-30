@@ -3937,11 +3937,37 @@ export class GithubService
     }
 
     /**
+     * HTTP 429, or 403 with no quota left or a `retry-after` header (GitHub's
+     * secondary rate limit). Structured fields only: message text is
+     * attacker-influenced and never decides anything.
+     */
+    private isRateLimitError(error: unknown): boolean {
+        const { status, response } = (error ?? {}) as {
+            status?: unknown;
+            response?: { headers?: Record<string, unknown> };
+        };
+        if (status === 429) {
+            return true;
+        }
+        if (status !== 403) {
+            return false;
+        }
+        const headers = response?.headers ?? {};
+        return (
+            String(headers['x-ratelimit-remaining']) === '0' ||
+            headers['retry-after'] !== undefined
+        );
+    }
+
+    /**
      * The artifacts GitHub attaches to an issue (public preview), from the
      * List endpoint alone: each item carries its name and current body. Read
-     * through the issue's own repository only. Never throws: what could not
-     * be read is named in `unreadArtifacts`, so the review can say its
-     * Business Logic coverage is incomplete.
+     * through the issue's own repository only. What could not be read is named
+     * in `unreadArtifacts`, so the review can say its Business Logic coverage
+     * is incomplete. Skipped on GitHub Enterprise Server, where the endpoint
+     * is not documented; a 404 on github.com means no artifacts. Only a rate
+     * limit throws, as `getIssue` does for the
+     * issue itself.
      */
     private async issueArtifacts(
         octokit: Awaited<ReturnType<typeof this.getAuthenticatedOctokit>>,
@@ -3954,6 +3980,11 @@ export class GithubService
         const API_VERSION = '2026-03-10';
         const PER_PAGE = 100;
         const TIMEOUT_MS = 10_000;
+        if (this.graphqlBaseUrlOf(octokit) !== 'https://api.github.com') {
+            // The artifacts endpoint is not documented on GitHub Enterprise
+            // Server: do not call it there.
+            return {};
+        }
         let list: unknown;
         try {
             list = (
@@ -3973,8 +4004,19 @@ export class GithubService
             ).data;
         } catch (error) {
             const status = (error as { status?: unknown })?.status;
-            // 404: the feature is unavailable here (GHES, older API, preview off).
+            if (this.isRateLimitError(error)) {
+                // Not an artifact problem: the review cannot go on as if it were.
+                throw error;
+            }
             if (status === 404) {
+                // On github.com a 404 on the list means the issue has no
+                // artifacts.
+                this.logger.debug({
+                    message:
+                        'GitHub issue has no artifacts (list returned 404)',
+                    context: GithubService.name,
+                    metadata: { issueNumber },
+                });
                 return {};
             }
             return {
