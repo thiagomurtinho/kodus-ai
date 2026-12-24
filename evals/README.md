@@ -40,6 +40,7 @@ A test passes or fails the same on every run: unit tests, and contract tests tha
 | On demand | Anything else: another model, the full sets while their datasets change (`pnpm eval:weekly --model=<id> --set=full --out=<dir>`), an investigation. No floor. | Nothing alerts. | each eval's README |
 
 - **Each step's tests, its eval on every model and what it costs:** the quality panel's stages page, fed by `evals/stages.js` → `evals/stage-signals.js`.
+- **Code Review benchmark corpus** (provenance, adjudication, holdout, baseline report): `evals/scorer/benchmark/README.md`.
 - **Results:** Discord, the Actions job summary and the run's artifacts.
 - **Floors:** each eval's `targets.json`. **Judge:** `evals/investigation/recall-judge.js`. **Models:** `evals/shared/tier0-models.js`. **Scripted model:** `evals/shared/fake-llm-server.js`.
 - **Run locally:** `pnpm eval:wiring` (no keys) · `pnpm eval:nightly` · `pnpm eval:weekly --model=<id> --set=controlled --out=<dir>` · each eval's README for narrower runs.

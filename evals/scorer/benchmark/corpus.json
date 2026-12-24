@@ -1,0 +1,4654 @@
+{
+    "version": 1,
+    "window": {
+        "from": "2026-11-25T00:00:00Z",
+        "until": "2026-12-04T21:51:21Z"
+    },
+    "historical_comments": [
+        {
+            "id": "shape-up-os-4698967271",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4698967271,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4698967271",
+                "created_at": "2026-11-25T18:10:34Z",
+                "body_sha256": "797907eab7a1cf1735ccee9671c1c629a7d1ea52b263dc34553ea3259fa66162"
+            },
+            "reviewed_sha": "095d335e212e14832d5529ef09fc8f9a0914cc33",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 3
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4698982634,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "c0c70383c599b6a70aef3dcec351ecd2f1f4ee8f52f9ac37faf629285c7745d9"
+                },
+                {
+                    "comment_id": 4698991584,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "2982fdc556924454197b140a5d341841987a801dd6d0a1bb97fd9e57c4dd4dff"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4698991584",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4698991584,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4698991584",
+                "created_at": "2026-11-25T18:12:38Z",
+                "body_sha256": "2982fdc556924454197b140a5d341841987a801dd6d0a1bb97fd9e57c4dd4dff"
+            },
+            "reviewed_sha": "095d335e212e14832d5529ef09fc8f9a0914cc33",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 3
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4699183241",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4699183241,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4699183241",
+                "created_at": "2026-11-25T18:30:07Z",
+                "body_sha256": "2768a90d3f2b60f10a7f13dcaec7eb858b74e9e20145063fc6a319b949f84d42"
+            },
+            "reviewed_sha": "d8a608107d15bb02ae2eef807e6ee6eb6ef941de",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "cancelled": 7,
+                "failure": 3,
+                "skipped": 2,
+                "success": 17
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4699206532,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "522c717f68706cc117684561664b23b4d4b43093f6bf358b867e2ed1f9e98ef6"
+                },
+                {
+                    "comment_id": 4699211045,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "6b6989b9952b243e4a9a4f26e4db6f0789dbbeda91d8e39c6eff526d2e0bb42b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4699183819",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4699183819,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4699183819",
+                "created_at": "2026-11-25T18:30:11Z",
+                "body_sha256": "a9bb3d10fffea98d14bb7a1a0ea6d66a5eaa1de9d5f574dff13209bdae7a5d0a"
+            },
+            "reviewed_sha": "d8a608107d15bb02ae2eef807e6ee6eb6ef941de",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "cancelled": 7,
+                "failure": 3,
+                "skipped": 2,
+                "success": 17
+            },
+            "bot_category": "Security",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4699207024,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "6cb0bc1c81d0bc9948df3e1061681f9e02f3636d6a795949430eefe1e16404b4"
+                },
+                {
+                    "comment_id": 4699214616,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "144debf1043b9edda505ae067b1c57db9999ed260710a9b4309cee8175147c96"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4699209611",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4699209611,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4699209611",
+                "created_at": "2026-11-25T18:32:36Z",
+                "body_sha256": "0694d1217e691c2efbbf217207ea4547b86e15685cbcec94645da0d40780f7ca"
+            },
+            "reviewed_sha": "c8f4a2423cbb7ae74910ed4d6eca953a389fc63f",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "cancelled": 5,
+                "failure": 2,
+                "skipped": 1,
+                "success": 7
+            },
+            "bot_category": "Security",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4699240651,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "fc560774dfc4302be933f5842c4225553aeea3ce057ff43781b417a9976f4661"
+                },
+                {
+                    "comment_id": 4699246550,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "71e11458bae2ffeeb037c72f25aa04995476788c9b7e52b6c2936908795c31bc"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4699211045",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4699211045,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4699211045",
+                "created_at": "2026-11-25T18:32:44Z",
+                "body_sha256": "6b6989b9952b243e4a9a4f26e4db6f0789dbbeda91d8e39c6eff526d2e0bb42b"
+            },
+            "reviewed_sha": "d8a608107d15bb02ae2eef807e6ee6eb6ef941de",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "cancelled": 7,
+                "failure": 3,
+                "skipped": 2,
+                "success": 17
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4699214616",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4699214616,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4699214616",
+                "created_at": "2026-11-25T18:33:05Z",
+                "body_sha256": "144debf1043b9edda505ae067b1c57db9999ed260710a9b4309cee8175147c96"
+            },
+            "reviewed_sha": "d8a608107d15bb02ae2eef807e6ee6eb6ef941de",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "cancelled": 7,
+                "failure": 3,
+                "skipped": 2,
+                "success": 17
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4699246550",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 337,
+                "comment_id": 4699246550,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/337#discussion_r4699246550",
+                "created_at": "2026-11-25T18:36:05Z",
+                "body_sha256": "71e11458bae2ffeeb037c72f25aa04995476788c9b7e52b6c2936908795c31bc"
+            },
+            "reviewed_sha": "c8f4a2423cbb7ae74910ed4d6eca953a389fc63f",
+            "base_sha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "head_sha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "merge_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "ci_at_reviewed_sha": {
+                "cancelled": 5,
+                "failure": 2,
+                "skipped": 1,
+                "success": 7
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4699432327",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 339,
+                "comment_id": 4699432327,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/339#discussion_r4699432327",
+                "created_at": "2026-11-25T18:51:47Z",
+                "body_sha256": "db81dac3374616a2b9d651e2d1376b8cf108def80db74992230bdb4ac8a0ae8d"
+            },
+            "reviewed_sha": "622fed1a9a8e010c0bbf674c8645a181c7a2453e",
+            "base_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "head_sha": "710879a7e512d79d49917ef88dc549204c90f228",
+            "merge_sha": "621d3bc547a49f468f57264419a5537bc4ae0b8c",
+            "ci_at_reviewed_sha": {
+                "cancelled": 10,
+                "failure": 5,
+                "skipped": 9,
+                "success": 13
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4699521967,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "c5fbd426f8e15c1c2442710f3038cef9054dfebe7c92f08aa620921310b24a67"
+                },
+                {
+                    "comment_id": 4699529597,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "dcd3a6877b9a6db0164fbcbc262f3058b420fd54d53eb65589523422d44f5132"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4699432876",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 339,
+                "comment_id": 4699432876,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/339#discussion_r4699432876",
+                "created_at": "2026-11-25T18:51:50Z",
+                "body_sha256": "4cf3422ba4f19a066ff1bef67a8d577e780b19752f9bb9efe454a66b080da222"
+            },
+            "reviewed_sha": "622fed1a9a8e010c0bbf674c8645a181c7a2453e",
+            "base_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "head_sha": "710879a7e512d79d49917ef88dc549204c90f228",
+            "merge_sha": "621d3bc547a49f468f57264419a5537bc4ae0b8c",
+            "ci_at_reviewed_sha": {
+                "cancelled": 10,
+                "failure": 5,
+                "skipped": 9,
+                "success": 13
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4699521398,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "1945f7a92a5704d629ea8a86a62a0e012c21f151ddb0b6973c773374d0f0d036"
+                },
+                {
+                    "comment_id": 4699528503,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "a9fb4227c882e930fb577946d86676d27f38809f53c6f92cc437bd494b6e67d2"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4699528503",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 339,
+                "comment_id": 4699528503,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/339#discussion_r4699528503",
+                "created_at": "2026-11-25T19:00:43Z",
+                "body_sha256": "a9fb4227c882e930fb577946d86676d27f38809f53c6f92cc437bd494b6e67d2"
+            },
+            "reviewed_sha": "622fed1a9a8e010c0bbf674c8645a181c7a2453e",
+            "base_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "head_sha": "710879a7e512d79d49917ef88dc549204c90f228",
+            "merge_sha": "621d3bc547a49f468f57264419a5537bc4ae0b8c",
+            "ci_at_reviewed_sha": {
+                "cancelled": 10,
+                "failure": 5,
+                "skipped": 9,
+                "success": 13
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4699529597",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 339,
+                "comment_id": 4699529597,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/339#discussion_r4699529597",
+                "created_at": "2026-11-25T19:00:49Z",
+                "body_sha256": "dcd3a6877b9a6db0164fbcbc262f3058b420fd54d53eb65589523422d44f5132"
+            },
+            "reviewed_sha": "622fed1a9a8e010c0bbf674c8645a181c7a2453e",
+            "base_sha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "head_sha": "710879a7e512d79d49917ef88dc549204c90f228",
+            "merge_sha": "621d3bc547a49f468f57264419a5537bc4ae0b8c",
+            "ci_at_reviewed_sha": {
+                "cancelled": 10,
+                "failure": 5,
+                "skipped": 9,
+                "success": 13
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4700693990",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 342,
+                "comment_id": 4700693990,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/342#discussion_r4700693990",
+                "created_at": "2026-11-25T20:48:17Z",
+                "body_sha256": "912223e821f18debe3b5de755532fec6343dede677b3c22b51e6ed2a5d73e170"
+            },
+            "reviewed_sha": "4759f02c4dd55a24118451e213ee24771065e4a8",
+            "base_sha": "a556e1aa6eb6e3941732314e7d3f39c39cea4756",
+            "head_sha": "e3268245e8ac5ea99ecce07ed4b8fdd9d67a0e80",
+            "merge_sha": "b0d012ff8d4437fffe03aa327119eaac4b03ec94",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4700699753,
+                    "author": "shape-up-os-session[bot]",
+                    "body_sha256": "bcb6511935aabe463fe8351a6f3b59f9d1feade70c8ca82c85b2b749ffc5cfcf"
+                },
+                {
+                    "comment_id": 4700703608,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "4a01b6b0474727789d21a6863b2cf6e3d8d1e55b8ef618937d1e8db49fa92baa"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4700703608",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 342,
+                "comment_id": 4700703608,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/342#discussion_r4700703608",
+                "created_at": "2026-11-25T20:49:13Z",
+                "body_sha256": "4a01b6b0474727789d21a6863b2cf6e3d8d1e55b8ef618937d1e8db49fa92baa"
+            },
+            "reviewed_sha": "4759f02c4dd55a24118451e213ee24771065e4a8",
+            "base_sha": "a556e1aa6eb6e3941732314e7d3f39c39cea4756",
+            "head_sha": "e3268245e8ac5ea99ecce07ed4b8fdd9d67a0e80",
+            "merge_sha": "b0d012ff8d4437fffe03aa327119eaac4b03ec94",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4712478173",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 372,
+                "comment_id": 4712478173,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/372#discussion_r4712478173",
+                "created_at": "2026-11-26T19:02:52Z",
+                "body_sha256": "427df274e7d04aea8b9cf7f81949e971ad29006675bc412d37ed5b1b6beacc64"
+            },
+            "reviewed_sha": "ac039802c732703d60b381971a35a1a1a193e7c4",
+            "base_sha": "d08851966c159bc20cea9e8fbd8b480e53357a5a",
+            "head_sha": "bd97da4925f7a007a7d849d87bf75ec3f0734b3c",
+            "merge_sha": "80bf6c20fed8915ff66bfceb6a91d2da995e6241",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4712482637,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "7082cddaa85b113fb97e8b2c13342c4b280523ea7b10ddb064a37f244c2665e9"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4713249912",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 374,
+                "comment_id": 4713249912,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/374#discussion_r4713249912",
+                "created_at": "2026-11-26T20:49:04Z",
+                "body_sha256": "c10a1a58bbf1e6716fc1ff88a3028564ccb80aa9c36f05009a214a05e696b7bb"
+            },
+            "reviewed_sha": "3e570eaa50c2179c97e8cca11905e19f1c252e50",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "3dea579ee8d93337c589667d579d0e108c49c0ba",
+            "merge_sha": {
+                "missing": "pull request not merged"
+            },
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4713267699,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "e709eb05562089218e2853c2f44b2f135fc74aac8308e0766d4ecfadf7933e02"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4758342624",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 414,
+                "comment_id": 4758342624,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/414#discussion_r4758342624",
+                "created_at": "2026-12-01T17:41:40Z",
+                "body_sha256": "4eb0a857b95d1ea83b564195541a81d44901f9a3b1eb24aac4678ec2be1a7627"
+            },
+            "reviewed_sha": "5fee2b3e1bee292eb463b94431d385e7f1a90e15",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "8c12c9a13829e0e38300f14bb00b6b91d0f10f5f",
+            "merge_sha": "0a99581a75deb00016e608dd2f9734c9181bf8f1",
+            "ci_at_reviewed_sha": {
+                "cancelled": 5,
+                "failure": 4,
+                "skipped": 4,
+                "success": 32
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4758356100,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "e10c12ff1c3029fd2788c53264c893e951bb9e2621fac140e0bca2d52ea39b2d"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4758434192",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 414,
+                "comment_id": 4758434192,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/414#discussion_r4758434192",
+                "created_at": "2026-12-01T17:48:57Z",
+                "body_sha256": "78a2133a00efa481fb2bd5fe49662a3a37bf01eca8e9460dcf2f01379ae87d9f"
+            },
+            "reviewed_sha": "5fee2b3e1bee292eb463b94431d385e7f1a90e15",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "8c12c9a13829e0e38300f14bb00b6b91d0f10f5f",
+            "merge_sha": "0a99581a75deb00016e608dd2f9734c9181bf8f1",
+            "ci_at_reviewed_sha": {
+                "cancelled": 5,
+                "failure": 4,
+                "skipped": 4,
+                "success": 32
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4758440082,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "8c73a3ac8c2e8dd03c1d8c00b5930ccfe6ef257066b8c8b5bec6437a8ebf0244"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759121569",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 415,
+                "comment_id": 4759121569,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/415#discussion_r4759121569",
+                "created_at": "2026-12-01T18:42:25Z",
+                "body_sha256": "2cda23056411033edb3058fed466cd25e848ee54ad4b98006e73b02de2de061b"
+            },
+            "reviewed_sha": "94f1b86b91eab3e617eb167a046e4262d5073617",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "merge_sha": "27d61c13e63c51028b300642fdb269af9353ad28",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759148313,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "ebc10127ba01bef066459fe775bd7a4725580cdb41226608429b4acdd5ddf1a1"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759122221",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 415,
+                "comment_id": 4759122221,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/415#discussion_r4759122221",
+                "created_at": "2026-12-01T18:42:28Z",
+                "body_sha256": "e6a29c19feaca98597f53de45689356bda03a7085bda899822773f36ab2705e9"
+            },
+            "reviewed_sha": "94f1b86b91eab3e617eb167a046e4262d5073617",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "merge_sha": "27d61c13e63c51028b300642fdb269af9353ad28",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759148768,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "55d7711c159146da5e2b54726577e710153a18cc2c233756e1fba2d456a4772b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759122951",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 415,
+                "comment_id": 4759122951,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/415#discussion_r4759122951",
+                "created_at": "2026-12-01T18:42:31Z",
+                "body_sha256": "4f330c6cd211f9db21d6287ced2d7f5a7e1dfa378e64b42490b09400cf71a6b8"
+            },
+            "reviewed_sha": "94f1b86b91eab3e617eb167a046e4262d5073617",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "merge_sha": "27d61c13e63c51028b300642fdb269af9353ad28",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759149230,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "2bda197a86cc28af85819bb3547304eca8d906a8644a121ad0c325515526c701"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759123618",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 415,
+                "comment_id": 4759123618,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/415#discussion_r4759123618",
+                "created_at": "2026-12-01T18:42:35Z",
+                "body_sha256": "97e9ee1dbf1ea406e7b146c7e1f62cccbb7ceaae084039c3d5f18726dc1349d6"
+            },
+            "reviewed_sha": "94f1b86b91eab3e617eb167a046e4262d5073617",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "merge_sha": "27d61c13e63c51028b300642fdb269af9353ad28",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759149601,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "d86346738b5b88a02babb7c33cfbdd2020103587146ac1de63b7d2236d02c04e"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759127567",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 417,
+                "comment_id": 4759127567,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/417#discussion_r4759127567",
+                "created_at": "2026-12-01T18:42:53Z",
+                "body_sha256": "41d694a4d29c78940158c8614d2b7ba81731ff542f087dc362309c5c141ee673"
+            },
+            "reviewed_sha": "ec0c217dcdbaf2700f3ac7d52459541c9e6458e5",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "898be507a10860d4da02717fd2b1ac37a2bc4d9b",
+            "merge_sha": "6e51f90e7012f44b29fc45f1fd9158470ae251c7",
+            "ci_at_reviewed_sha": {
+                "skipped": 2,
+                "success": 28
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759135760,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "974c48e294beb3cad83f72f8930f2356e35dc83ec51a35bd908353c3bd4eafd2"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759294392",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 417,
+                "comment_id": 4759294392,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/417#discussion_r4759294392",
+                "created_at": "2026-12-01T18:56:04Z",
+                "body_sha256": "9fd8eee9a7c428769056fd848779f717899a1e728fb908e5a112036c07dd0780"
+            },
+            "reviewed_sha": "0ed7d81d04ccb270fb623d2ae2c9222463cc23bf",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "898be507a10860d4da02717fd2b1ac37a2bc4d9b",
+            "merge_sha": "6e51f90e7012f44b29fc45f1fd9158470ae251c7",
+            "ci_at_reviewed_sha": {
+                "cancelled": 2,
+                "failure": 1,
+                "skipped": 2,
+                "success": 25
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759317119,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "2df456e38d669526959d30fdf2c6bb7676af9c62056afb250b1c7058908404f0"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4759330962",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 415,
+                "comment_id": 4759330962,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/415#discussion_r4759330962",
+                "created_at": "2026-12-01T18:58:55Z",
+                "body_sha256": "592919fddcce272c72935faf11a43dd7793a97f2fdeac1ac3ef1e4810722d3e2"
+            },
+            "reviewed_sha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "base_sha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "head_sha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "merge_sha": "27d61c13e63c51028b300642fdb269af9353ad28",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 16
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4759344838,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "6a33a15fd379541418c2deb7208ccfa4303ba1e3e59a6731ecd443e00e9c7b24"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4760949281",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 419,
+                "comment_id": 4760949281,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/419#discussion_r4760949281",
+                "created_at": "2026-12-01T21:02:54Z",
+                "body_sha256": "0cf1b92c30a14f93203ac82afeda533ff37a0ef281fd09d4bfccf94668b94f5e"
+            },
+            "reviewed_sha": "0b5dbb7657d4dae2542b5edc1b0b86396e791057",
+            "base_sha": "6e51f90e7012f44b29fc45f1fd9158470ae251c7",
+            "head_sha": "cad0feacce6723468fcfec80e0aa6b24dd64b2cd",
+            "merge_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "ci_at_reviewed_sha": {
+                "skipped": 2,
+                "success": 28
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4760955014,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "3c8b209b8885f0b5f42383571faac1f2db35e5b0597777c48cae3a0cff6621ef"
+                },
+                {
+                    "comment_id": 4761013809,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "9b4a59525bdfb17777f9f6a9174c25bf83028b8d2e588f3bab3d0a2bfb2974fb"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4761135496",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 419,
+                "comment_id": 4761135496,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/419#discussion_r4761135496",
+                "created_at": "2026-12-01T21:18:35Z",
+                "body_sha256": "28a4233ce6944041d5ec918f1b9064f98881a8e43be5753a9489cbf1b041aff7"
+            },
+            "reviewed_sha": "cad0feacce6723468fcfec80e0aa6b24dd64b2cd",
+            "base_sha": "6e51f90e7012f44b29fc45f1fd9158470ae251c7",
+            "head_sha": "cad0feacce6723468fcfec80e0aa6b24dd64b2cd",
+            "merge_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "ci_at_reviewed_sha": {
+                "skipped": 4,
+                "success": 30
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4761141005,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "4b7c2b459ccbcd6c80cc6e99592021b7cb88d328468ceb37aed45ab53c215e8e"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762603182",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762603182,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762603182",
+                "created_at": "2026-12-01T23:38:28Z",
+                "body_sha256": "87a94c2d2c3797ba06c60d8a0ca6ef4ac8e33eed72c534823b7cf0c7e865848d"
+            },
+            "reviewed_sha": "e820e1d5a59fcd133824e19fa55dd4b1c454b0e6",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "failure": 1,
+                "skipped": 10,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762629688,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "91634ba399ecbc8e5c0f0ca3b40f126fdb4f11270292509785968baf5dc571cc"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762603625",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762603625,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762603625",
+                "created_at": "2026-12-01T23:38:31Z",
+                "body_sha256": "a0ab52acf8a265cb13cfc71d0df233f445a022663163719462a650b6d082d9ca"
+            },
+            "reviewed_sha": "e820e1d5a59fcd133824e19fa55dd4b1c454b0e6",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "failure": 1,
+                "skipped": 10,
+                "success": 17
+            },
+            "bot_category": "Performance",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762630170,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "fad5d216d9a6ca1974a436ffdd09fac4045949379582976a58ed880944661a10"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762747071",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762747071,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762747071",
+                "created_at": "2026-12-01T23:55:27Z",
+                "body_sha256": "feeb7a20c9fab97bf70623cc6f04d3078fcfda3236864ee2ff004ec3fc7c7433"
+            },
+            "reviewed_sha": "13db57b874fe77218b7edf29f97543903740f15f",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Security",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762761330,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "4233779e4a63305d06800ffecbff891f1d571b5d2802de69ac74ad21d43382f7"
+                },
+                {
+                    "comment_id": 4762779491,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "94ac9b178db956844e81d4a2ccf228dc367d5c243ec27623abefe5cb4e72b64f"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762747556",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762747556,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762747556",
+                "created_at": "2026-12-01T23:55:30Z",
+                "body_sha256": "4e0f59c7855b6eb39ae21c2b8761c0577ddc5b5bfacb40752ff5bc46d7225412"
+            },
+            "reviewed_sha": "13db57b874fe77218b7edf29f97543903740f15f",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762758108,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "5ae3be8c64c32e66a54253e63782b960575dd75a4381d5ecfae2db6d2a3f579a"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762747968",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762747968,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762747968",
+                "created_at": "2026-12-01T23:55:33Z",
+                "body_sha256": "fad8aaf1a4230322535e3226556d9b9335966e317aa84874c7c7c45f62966490"
+            },
+            "reviewed_sha": "13db57b874fe77218b7edf29f97543903740f15f",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762757524,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "3f2ab0cafdef6d681da9e1094598e4ba792b3ab3e97abd15751b678bbe67b1a6"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762927307",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762927307,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762927307",
+                "created_at": "2026-12-02T00:17:25Z",
+                "body_sha256": "d6bb6b37d57f6458d8e0cdc41adcdec1f342d078819301ec1f81318a4f8a828c"
+            },
+            "reviewed_sha": "40f80272e5cf12b9fbfdf133192d57d5b340d2a7",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "cancelled": 7,
+                "failure": 1,
+                "skipped": 2,
+                "success": 21
+            },
+            "bot_category": "Security",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762946115,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "6239aa627901909abd8f2f56d9d4765fa6088c5db03ae861cb2e536c86d17eed"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4762927708",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4762927708,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4762927708",
+                "created_at": "2026-12-02T00:17:28Z",
+                "body_sha256": "d90c79cc4d699db71e1a9fdd3113a538d16f47eec9ba09b789abcee18bb73db6"
+            },
+            "reviewed_sha": "40f80272e5cf12b9fbfdf133192d57d5b340d2a7",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "cancelled": 7,
+                "failure": 1,
+                "skipped": 2,
+                "success": 21
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4762946524,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "dc0e49f9ab849a288fd1e69b395dc142165fd72c2ea35f95b8c92a58e8faedc8"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4763059766",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 423,
+                "comment_id": 4763059766,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/423#discussion_r4763059766",
+                "created_at": "2026-12-02T00:32:31Z",
+                "body_sha256": "7e072fa472ea2b78c69b1a5110b5aa0e4cf734a4a4f1b76000a310a20a11c9b5"
+            },
+            "reviewed_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "base_sha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "head_sha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "merge_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4763068066,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "709213069c7278f758b526b47b08779a088642cf6c459efc187fedbc6fcb586b"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4764301651",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4764301651,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4764301651",
+                "created_at": "2026-12-02T03:24:04Z",
+                "body_sha256": "387804121b2fa201a3b31230fb9e039d96aae194497394dbc82172051d586b6a"
+            },
+            "reviewed_sha": "75aa21e73ca8ae0002c062ef1c7d90e661b26c84",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "success": 3
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4764595602,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "cbf4bc859481705553db12c1ef48e7d7facdfa9f0aa91cb7fbaad19386636ad2"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4764302054",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4764302054,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4764302054",
+                "created_at": "2026-12-02T03:24:08Z",
+                "body_sha256": "97c66ce27daa0848710246b00511ecbb3900954b0a6b3bb4148509bdf0bb6d8c"
+            },
+            "reviewed_sha": "75aa21e73ca8ae0002c062ef1c7d90e661b26c84",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "success": 3
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4764595842,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "7178591cb8cd86fb0d9e5f3695433c10528acc7bd0b9e1e8bc62cb7f8f2dbf69"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4764432232",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 14,
+                "comment_id": 4764432232,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/14#discussion_r4764432232",
+                "created_at": "2026-12-02T03:44:04Z",
+                "body_sha256": "691d6d9dd3793ae5c7883d249c468fbad6e2018b8a87816fa82f699bed30bc37"
+            },
+            "reviewed_sha": "1be0b0c59f386b56ac39e4d55638500fd3ef1373",
+            "base_sha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "head_sha": "5ba2d5f239c3c25e86c85dba29ef73f26420bfdb",
+            "merge_sha": "c7b1f172e9613aced67be15130be164ecf6083b9",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4768141207,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "9afca0e7e68ee0e135904852b526a98f5ae69239f18c5aa06f7256764ebc3d72"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4764503581",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 17,
+                "comment_id": 4764503581,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/17#discussion_r4764503581",
+                "created_at": "2026-12-02T03:54:46Z",
+                "body_sha256": "9abb1c4df0490dbd56e9995e4bbe807af206600ba39b0fadbceb4c57e23077c4"
+            },
+            "reviewed_sha": "89ac1c51575547c8b1c864bcb58a940004a7da79",
+            "base_sha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "head_sha": "74762229b78cee7f25b21eebeaffe3eaf9dd3bfd",
+            "merge_sha": "d602871ce69ce37f94b7f9405632393377e852a3",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 2,
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4764509795,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "1d4102ad0359eb1b087393246cffee8bb33b58c482d86afca950a9431b1714c8"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4764633282",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4764633282,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4764633282",
+                "created_at": "2026-12-02T04:12:31Z",
+                "body_sha256": "b53108908f399133c7edec89ea16ab0c7b118d057e963b9bc1a57ce71877a72b"
+            },
+            "reviewed_sha": "a1eddf97ae0c86068f9022cdee95d5b8b5ba33c3",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4768140806,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "b12ff535ba0314cba489c95c43ee32d0c432f937eaab8fc7632ea754ace92dd9"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4768207040",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4768207040,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4768207040",
+                "created_at": "2026-12-02T10:34:38Z",
+                "body_sha256": "6f4167da1edc1f90e847ea1999d50193049aa2fc100abac16d85f83923c7d246"
+            },
+            "reviewed_sha": "c807a13a925fdd05358d20437345149bb664e272",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769197646,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "8fd4a00e943fc1179b125ed50d87fd333fbcbb28812138d19a789c43927db4a9"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4768207653",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4768207653,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4768207653",
+                "created_at": "2026-12-02T10:34:41Z",
+                "body_sha256": "9cdcbd22b753102a79aa50f576e40981568da053196ce320003b39fc50f042bc"
+            },
+            "reviewed_sha": "c807a13a925fdd05358d20437345149bb664e272",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769198018,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "cf848f7e0ff02fe2fb826430b6ef2d397ce762874c097ca2ef4a44161a2510b4"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4768208285",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4768208285,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4768208285",
+                "created_at": "2026-12-02T10:34:45Z",
+                "body_sha256": "cedc9bc9f5d3943f273a0aa2aa99b6b3520aa49b1670985ccf1de392cc5036c1"
+            },
+            "reviewed_sha": "c807a13a925fdd05358d20437345149bb664e272",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769198429,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "3ca02a12acf4f34684683e0f50f6849ebc219c001e538d7f6795ebda59dfe48e"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4769247796",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4769247796,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4769247796",
+                "created_at": "2026-12-02T12:07:12Z",
+                "body_sha256": "ca745a20b2521cc3862e137d89a91b3e9a8ca54e909e9be802170ee7a8c719b3"
+            },
+            "reviewed_sha": "5a6d2117708a0e5590d946e0fc89a5391f234a91",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769296626,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "9cf7ddb54a4eb1ed909c80c60e4f1a82eb724eb8c5fdad46c8f64d02a83dba60"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4769369271",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 9,
+                "comment_id": 4769369271,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/9#discussion_r4769369271",
+                "created_at": "2026-12-02T12:17:14Z",
+                "body_sha256": "99b2d24ec23a2508fc81f209ac23353dcbcaf7979f668211b97d5f199a05dd17"
+            },
+            "reviewed_sha": "e350295886a55c80458ce4251831a035184396ec",
+            "base_sha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "head_sha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "merge_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "ci_at_reviewed_sha": {
+                "success": 4
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769416169,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "c31a1e358353c42a966f8dd29d2012b653cd4fa1fe681e234f522eb1c093fa9f"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4769421272",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 427,
+                "comment_id": 4769421272,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/427#discussion_r4769421272",
+                "created_at": "2026-12-02T12:21:44Z",
+                "body_sha256": "5881a6aea06160bc8186710f58466bda8217b1f3f0a73f2119f0d741d017d8c8"
+            },
+            "reviewed_sha": "00a8e25fc6f2e62c41057211740798f8e1297a8d",
+            "base_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "head_sha": "3e5442ca1e46f36d6e70a743c1b77b83dde035ed",
+            "merge_sha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769437757,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "08993daf2f252c9b5de9dcd0ff873e6f133ad3482b8f5bf3219a1de01fec5338"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4769421862",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 427,
+                "comment_id": 4769421862,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/427#discussion_r4769421862",
+                "created_at": "2026-12-02T12:21:48Z",
+                "body_sha256": "67803fd953f4d6b08a013a8fd048e872a17f6be31feb84c2ae78f29d7945cd99"
+            },
+            "reviewed_sha": "00a8e25fc6f2e62c41057211740798f8e1297a8d",
+            "base_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "head_sha": "3e5442ca1e46f36d6e70a743c1b77b83dde035ed",
+            "merge_sha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769438213,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "9701dee3108cc95069ca8e50331cea20ef8538a795f6fdc1b856b512ed6556a8"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4769422505",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 427,
+                "comment_id": 4769422505,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/427#discussion_r4769422505",
+                "created_at": "2026-12-02T12:21:51Z",
+                "body_sha256": "aed1725e0e9671d72c3eeb738cb0c7aded0962b95202bea3bc26d927717e4a08"
+            },
+            "reviewed_sha": "00a8e25fc6f2e62c41057211740798f8e1297a8d",
+            "base_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "head_sha": "3e5442ca1e46f36d6e70a743c1b77b83dde035ed",
+            "merge_sha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769438585,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "1a344ec4571fe6450083962a330a8dbe2b893004cf18f98ad81fae0a90c5b1ee"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4769562715",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 427,
+                "comment_id": 4769562715,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/427#discussion_r4769562715",
+                "created_at": "2026-12-02T12:33:50Z",
+                "body_sha256": "ae70a1180708e43df30a78a391c21ebfac1e104052571d148356dab2771534c4"
+            },
+            "reviewed_sha": "3e5442ca1e46f36d6e70a743c1b77b83dde035ed",
+            "base_sha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "head_sha": "3e5442ca1e46f36d6e70a743c1b77b83dde035ed",
+            "merge_sha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4769574545,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "6352ae9d53a059e7ca378d2ff95259e96dba4590f5129605dfbcc34302757e79"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4770624415",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 429,
+                "comment_id": 4770624415,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/429#discussion_r4770624415",
+                "created_at": "2026-12-02T13:54:40Z",
+                "body_sha256": "a479f123473e9ca57962975c35bdea11e65a3e2cbda0fee7cc288ffa8de6ec83"
+            },
+            "reviewed_sha": "878f8fa352b474a39b1f334217784d199492254c",
+            "base_sha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "head_sha": "837f24dd59114228ed6741089d75a9077f3df377",
+            "merge_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4770670671,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "31e451951fd497f7f2f197c7021bd07651dd4b0d4cbb498c0e2015296f708bba"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4770625289",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 429,
+                "comment_id": 4770625289,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/429#discussion_r4770625289",
+                "created_at": "2026-12-02T13:54:43Z",
+                "body_sha256": "6fce54cab64054514927dc8197fc3fff9eba8c7f97c7c1a9cb9fa24fffb501d2"
+            },
+            "reviewed_sha": "878f8fa352b474a39b1f334217784d199492254c",
+            "base_sha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "head_sha": "837f24dd59114228ed6741089d75a9077f3df377",
+            "merge_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4770671215,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "d21cc0fc86351502947b5c5aea87844971bb5f0f119c69b08374d32b4b141140"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4771805966",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 19,
+                "comment_id": 4771805966,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/19#discussion_r4771805966",
+                "created_at": "2026-12-02T15:17:56Z",
+                "body_sha256": "de9a89a3d6213979e785efa48d222cb302cf4321b2f97ca5f029cfc5886bd3dd"
+            },
+            "reviewed_sha": "c80195c3fc8448982c06d4c65c8e36a350fe632b",
+            "base_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "head_sha": "7cb76b557769aea01d57bf313638b48fbd6c4d51",
+            "merge_sha": "e4b0f920361e1207934f58e0c06c19f0e3b5dd88",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 2,
+                "success": 5
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4771819179,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "c887c154f769784d3fc8c5be0ee9be59b031a705f83bfabc5bd3248201c4af1b"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4771806771",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 19,
+                "comment_id": 4771806771,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/19#discussion_r4771806771",
+                "created_at": "2026-12-02T15:17:59Z",
+                "body_sha256": "4c1f69e2f2cd5b0b17be8ba337bf347db5982dc6ec3990f01d882f936716f504"
+            },
+            "reviewed_sha": "c80195c3fc8448982c06d4c65c8e36a350fe632b",
+            "base_sha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "head_sha": "7cb76b557769aea01d57bf313638b48fbd6c4d51",
+            "merge_sha": "e4b0f920361e1207934f58e0c06c19f0e3b5dd88",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 2,
+                "success": 5
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4771819888,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "32f79dc6ca800b5d5c6b375d75861fbcdd8aca035ece98188f049679f3876f48"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4773727122",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 23,
+                "comment_id": 4773727122,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/23#discussion_r4773727122",
+                "created_at": "2026-12-02T18:09:37Z",
+                "body_sha256": "4fc9acc2bfdac8ed78a70ed15373bddf4e2713411606b35b0e0d721f41c5fde1"
+            },
+            "reviewed_sha": "45af150165f79f33873608ae1bc6fa51187d4af1",
+            "base_sha": "ae8fcf55ec0c2bbbef5d874333ba6a954ed5c9f6",
+            "head_sha": "45af150165f79f33873608ae1bc6fa51187d4af1",
+            "merge_sha": {
+                "missing": "pull request not merged"
+            },
+            "ci_at_reviewed_sha": {
+                "pending": 1,
+                "success": 5
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4774741595,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "439b25d6720e795344042d68a0563a63cf20b81c951ac13e3ae22fc61c57f12c"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4778004188",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 27,
+                "comment_id": 4778004188,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/27#discussion_r4778004188",
+                "created_at": "2026-12-03T00:12:31Z",
+                "body_sha256": "70952c123e432f58d41e6ad4936cbf6d1b7ade1a3752ee73862cb6f919045603"
+            },
+            "reviewed_sha": "c0b3e49f16e074383461f8df786cad16a3cd6e05",
+            "base_sha": "da799b049560780755557259b647fb5220bef1f4",
+            "head_sha": "235f12b6e01b7730f13ef0225e1d8e354fda79c4",
+            "merge_sha": "f0b972ec0fe3cb01c6fe7a67a812d2b0c83be32c",
+            "ci_at_reviewed_sha": {
+                "success": 5
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778011872,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "4ccc5931a5ef0dcd0137fe5dfeed0ed496af871c742c133bf843805597d202de"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4778081634",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 28,
+                "comment_id": 4778081634,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/28#discussion_r4778081634",
+                "created_at": "2026-12-03T00:21:54Z",
+                "body_sha256": "688e66099c52165612ae284d66aa0c021a9f60e08d88c819efd4129b3e46b2a4"
+            },
+            "reviewed_sha": "d1fab67b2ab7f0e2cb075d569031bd576a230e39",
+            "base_sha": "da799b049560780755557259b647fb5220bef1f4",
+            "head_sha": "5b761c8d0b85d3d6b4b4a4a41e0d4ab0c922230b",
+            "merge_sha": "13545e3e34e70ecbe10e81e5cf2ffec94da13986",
+            "ci_at_reviewed_sha": {
+                "success": 5
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778094019,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "ee15c0857b36dda4561978dedbaebd95af96a6000241caf38c4ae09670f3a83b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4778095110",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778095110,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778095110",
+                "created_at": "2026-12-03T00:23:33Z",
+                "body_sha256": "a03e5e42ecc274e0e48256b023d2ab5b2fc6627a816dc3e517b313f1712928de"
+            },
+            "reviewed_sha": "2ac247e6806773b4917bfde2d8e1c23fc0b75b71",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778112773,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "e18924b07c0287d70bc4564875fc98ccaff35bea9d6bc40251766d56f3594b07"
+                },
+                {
+                    "comment_id": 4778484279,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "833cf6c9f0e97b99c7274cfd8b2d008c06a58ebb6fe86ceb4603a73d493bece5"
+                },
+                {
+                    "comment_id": 4778487728,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "dd4e2c2484b0a68e8640453b0f3e4d124aaf294fea3ce5776378af122f012a90"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4778099076",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 27,
+                "comment_id": 4778099076,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/27#discussion_r4778099076",
+                "created_at": "2026-12-03T00:24:04Z",
+                "body_sha256": "3227f90c50ca0cb3d1afe825eb0fedd28200fe9207a8907bc5cd6d6bee833be8"
+            },
+            "reviewed_sha": "aebb79f05ff595a8637e1d4cb0870da1281c0a67",
+            "base_sha": "da799b049560780755557259b647fb5220bef1f4",
+            "head_sha": "235f12b6e01b7730f13ef0225e1d8e354fda79c4",
+            "merge_sha": "f0b972ec0fe3cb01c6fe7a67a812d2b0c83be32c",
+            "ci_at_reviewed_sha": {
+                "success": 5
+            },
+            "bot_category": "Security",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778111652,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "37b16beb4f3fc2d2b32f7e6843228ea1252317e9c4536286fd7f3945c036fb46"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4778143410",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778143410,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778143410",
+                "created_at": "2026-12-03T00:29:56Z",
+                "body_sha256": "fca99cd7f5db7d4164d7115170fa0be714bdc24ec4c919536997c2d2a20ec560"
+            },
+            "reviewed_sha": "2ac247e6806773b4917bfde2d8e1c23fc0b75b71",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778150956,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "2f8fa30b499c20b93da4393fab0125a32fa679761193d3e7ae0c524acfd9b8ef"
+                },
+                {
+                    "comment_id": 4778441279,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "615ca006337954f0d66a7096c60355e3025652a6bc640ee654abb3a6764d31f1"
+                },
+                {
+                    "comment_id": 4778445145,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "4563c5d86305fff04bfaff8e54c89d866dc1cf0645a6bcaa38b85db8af83c04b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4778143773",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778143773,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778143773",
+                "created_at": "2026-12-03T00:29:59Z",
+                "body_sha256": "f698281f8957e137f4b37cb87836c7e1eb2f6104dd1df3d4a4255c0b7201efff"
+            },
+            "reviewed_sha": "2ac247e6806773b4917bfde2d8e1c23fc0b75b71",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778150636,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "ce25b644cc48b7c6e33b885fe589efc46005cbe22bec97fe7d175c689f6d234b"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4778162120",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 26,
+                "comment_id": 4778162120,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/26#discussion_r4778162120",
+                "created_at": "2026-12-03T00:32:04Z",
+                "body_sha256": "7cab8c067a0a048a836190fd6d901120020b7aa3ae48a8b273cb7de16b916a7d"
+            },
+            "reviewed_sha": "fa113d275b07f5fd33c0f75beb07c0c5a844d40f",
+            "base_sha": "13545e3e34e70ecbe10e81e5cf2ffec94da13986",
+            "head_sha": "804ee70caf418f1f40392c90c0ea95b8b72850c8",
+            "merge_sha": "8e0acdc2dee2e3c53d3da49d2978aa97b2c7d626",
+            "ci_at_reviewed_sha": {
+                "success": 6
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778191452,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "0f1ed4f11c95b5765f6d125517ab42e1f1f18fd5c0dc1efcea5d61abb06ec613"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4778173518",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 27,
+                "comment_id": 4778173518,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/27#discussion_r4778173518",
+                "created_at": "2026-12-03T00:33:12Z",
+                "body_sha256": "b33caf5041395760789673eebdeacdaaacc19d4e5a5fbf44ba1c2d8a088627ce"
+            },
+            "reviewed_sha": "235f12b6e01b7730f13ef0225e1d8e354fda79c4",
+            "base_sha": "da799b049560780755557259b647fb5220bef1f4",
+            "head_sha": "235f12b6e01b7730f13ef0225e1d8e354fda79c4",
+            "merge_sha": "f0b972ec0fe3cb01c6fe7a67a812d2b0c83be32c",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 9
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778185652,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "4926c57ad81d39d345589a2344f1bf1795e649e2de5e0b14e13538a66f0155ac"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4778185569",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 28,
+                "comment_id": 4778185569,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/28#discussion_r4778185569",
+                "created_at": "2026-12-03T00:34:44Z",
+                "body_sha256": "c2d109058c64f9d3d4c3969a69fc5e445ecb71924792b8725bed6312e93af4dd"
+            },
+            "reviewed_sha": "a7976dd0c5c0d47cbe0ec78c3a1f207641dd2faa",
+            "base_sha": "da799b049560780755557259b647fb5220bef1f4",
+            "head_sha": "5b761c8d0b85d3d6b4b4a4a41e0d4ab0c922230b",
+            "merge_sha": "13545e3e34e70ecbe10e81e5cf2ffec94da13986",
+            "ci_at_reviewed_sha": {
+                "success": 5
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778190149,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "fd982f8e20dfc1087a885ade52130362d3759960258199a1e4fc15b46f1acb2b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4778269609",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778269609,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778269609",
+                "created_at": "2026-12-03T00:45:20Z",
+                "body_sha256": "ba558cde7697f30e231d53823f8c23dda123940b0a7a581adee71a6efaf48d5f"
+            },
+            "reviewed_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "skipped": 4,
+                "success": 30
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778276552,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "5bf62f57143362c35f75ebe42fcfe967ac9734eddaf60e017c2e6027b717cac1"
+                },
+                {
+                    "comment_id": 4778441003,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "f22a7dd5a7b13ff77fae25ff4b38da342e49d39e3a1a0faa12edb99e30426ee1"
+                },
+                {
+                    "comment_id": 4778445638,
+                    "author": "kodus-selfhosted-thiago[bot]",
+                    "body_sha256": "d11de5efa23b8a8e14bf1bcf9bf43aaed6bea4f6eaedff3797721bd4a92a54df"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4778445145",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778445145,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778445145",
+                "created_at": "2026-12-03T01:06:51Z",
+                "body_sha256": "4563c5d86305fff04bfaff8e54c89d866dc1cf0645a6bcaa38b85db8af83c04b"
+            },
+            "reviewed_sha": "2ac247e6806773b4917bfde2d8e1c23fc0b75b71",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4778445638",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778445638,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778445638",
+                "created_at": "2026-12-03T01:06:55Z",
+                "body_sha256": "d11de5efa23b8a8e14bf1bcf9bf43aaed6bea4f6eaedff3797721bd4a92a54df"
+            },
+            "reviewed_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "skipped": 4,
+                "success": 30
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4778487728",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 432,
+                "comment_id": 4778487728,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/432#discussion_r4778487728",
+                "created_at": "2026-12-03T01:11:54Z",
+                "body_sha256": "dd4e2c2484b0a68e8640453b0f3e4d124aaf294fea3ce5776378af122f012a90"
+            },
+            "reviewed_sha": "2ac247e6806773b4917bfde2d8e1c23fc0b75b71",
+            "base_sha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "head_sha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "merge_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 3,
+                "success": 15
+            },
+            "bot_category": {
+                "missing": "no category badge"
+            },
+            "bot_severity": {
+                "missing": "no severity badge"
+            },
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4778574786",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 435,
+                "comment_id": 4778574786,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/435#discussion_r4778574786",
+                "created_at": "2026-12-03T01:22:57Z",
+                "body_sha256": "2ab9a6a7008e892914b69c29500ae65fff5e4e181d656771f03155dee6e1c761"
+            },
+            "reviewed_sha": "b1505a12048e1b62b53e1648b7c3b45c2f02028d",
+            "base_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "head_sha": "8c6786c8476c5285e093941893f9c3bc57c2d326",
+            "merge_sha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "ci_at_reviewed_sha": {
+                "cancelled": 2,
+                "failure": 4,
+                "skipped": 10,
+                "success": 12
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778601226,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "04034947e4a2f95f9957ab2adc2cf4182f149b92c2b1eac352958066b5489cf6"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4778862174",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 435,
+                "comment_id": 4778862174,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/435#discussion_r4778862174",
+                "created_at": "2026-12-03T02:00:46Z",
+                "body_sha256": "30dbaa2d3ae3d4cda32a3bdb8c2a1975f272ff9f6a29ff262987958a78ca3b83"
+            },
+            "reviewed_sha": "8c6786c8476c5285e093941893f9c3bc57c2d326",
+            "base_sha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "head_sha": "8c6786c8476c5285e093941893f9c3bc57c2d326",
+            "merge_sha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 16
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4778872412,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "7f383127c2ef4e97c6643040debe67752cc5c819fc35cfd501b8cc91e5f5fad9"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4784195757",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 436,
+                "comment_id": 4784195757,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/436#discussion_r4784195757",
+                "created_at": "2026-12-03T11:47:10Z",
+                "body_sha256": "ea9f4fa22417cce534864c5f1c8f5d98b86f629e952de8d845156be789a96adb"
+            },
+            "reviewed_sha": "3ade4de429c3e6f7a08123bc31b907cca0dd9f62",
+            "base_sha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "head_sha": "3ade4de429c3e6f7a08123bc31b907cca0dd9f62",
+            "merge_sha": "284aca491f377c0136e23724bcf0f8ee4401dba3",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "failure": 4,
+                "skipped": 13,
+                "success": 29
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4784236525,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "eab15cd01e21ce113be06f9d21ba491de3b542707aa8b6b46f2dde9cea38dc84"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4785772349",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 439,
+                "comment_id": 4785772349,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/439#discussion_r4785772349",
+                "created_at": "2026-12-03T13:59:05Z",
+                "body_sha256": "7bebbeafd1dcef6257efe75a0013dad09a3ced3b3cf07a9df9e8f0a5a93b9395"
+            },
+            "reviewed_sha": "99d38e5895787372c6738fb002b5d20c45a5a520",
+            "base_sha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "head_sha": "a8629420d08d07a3a746bc24f1d740959128d505",
+            "merge_sha": "d943ffb93c5cb80b909c8595ecdb6c684a11be5f",
+            "ci_at_reviewed_sha": {
+                "failure": 2,
+                "skipped": 9,
+                "success": 19
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4785821361,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "8f9b093eb6ea2d16655f56fc9d6aa6161bed7d462a3f5b6198a5b320c2bf9da4"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4785773265",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 439,
+                "comment_id": 4785773265,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/439#discussion_r4785773265",
+                "created_at": "2026-12-03T13:59:08Z",
+                "body_sha256": "cf9fd9daf592dc77fc4c186679187e6c8019b9cef3488275f66c8e5d61097f79"
+            },
+            "reviewed_sha": "99d38e5895787372c6738fb002b5d20c45a5a520",
+            "base_sha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "head_sha": "a8629420d08d07a3a746bc24f1d740959128d505",
+            "merge_sha": "d943ffb93c5cb80b909c8595ecdb6c684a11be5f",
+            "ci_at_reviewed_sha": {
+                "failure": 2,
+                "skipped": 9,
+                "success": 19
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4785820378,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "26d5b80cf29f2f666ed3d22f09c1103dcfbab8db76b29923e35390d06d5861a5"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4785956780",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 439,
+                "comment_id": 4785956780,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/439#discussion_r4785956780",
+                "created_at": "2026-12-03T14:12:42Z",
+                "body_sha256": "e30e2b3200facacdbf33d9e7bc8316eea2c760a399fe9339a2919ad8e996463d"
+            },
+            "reviewed_sha": "c987d6c3c3661c3faae4c1c47974f8da3a022e5f",
+            "base_sha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "head_sha": "a8629420d08d07a3a746bc24f1d740959128d505",
+            "merge_sha": "d943ffb93c5cb80b909c8595ecdb6c684a11be5f",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4786020837,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "d3a18d9e1215ce5ed4e3c29903b6bc18023c1d121c4f373377167a177c33d3e1"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4787167927",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 443,
+                "comment_id": 4787167927,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/443#discussion_r4787167927",
+                "created_at": "2026-12-03T15:38:29Z",
+                "body_sha256": "d74cbd3d7ef2fef00c8d8d3a7f241f070b0754a8c893779f1265e31c7d0166e4"
+            },
+            "reviewed_sha": "9dd0a935d255006165b54e7528aadbba40f6df4a",
+            "base_sha": "284aca491f377c0136e23724bcf0f8ee4401dba3",
+            "head_sha": "57814da5e3a0fd608fed1367bb17299109896ca3",
+            "merge_sha": "fcadac197a7df19bbf47b45c647e5947d9ad8cbf",
+            "ci_at_reviewed_sha": {
+                "cancelled": 2,
+                "failure": 1,
+                "skipped": 8,
+                "success": 19
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4787438694",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 443,
+                "comment_id": 4787438694,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/443#discussion_r4787438694",
+                "created_at": "2026-12-03T15:58:02Z",
+                "body_sha256": "064034e2548ffab2c8efe2493bd34cbaa3d73af43526527d9ca096284d9a6585"
+            },
+            "reviewed_sha": "57814da5e3a0fd608fed1367bb17299109896ca3",
+            "base_sha": "284aca491f377c0136e23724bcf0f8ee4401dba3",
+            "head_sha": "57814da5e3a0fd608fed1367bb17299109896ca3",
+            "merge_sha": "fcadac197a7df19bbf47b45c647e5947d9ad8cbf",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": []
+        },
+        {
+            "id": "shape-up-os-4789695524",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 445,
+                "comment_id": 4789695524,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/445#discussion_r4789695524",
+                "created_at": "2026-12-03T18:46:10Z",
+                "body_sha256": "568a7c54e326b2d900a542eb7732bb388c4ba46f3256a7e5d49cb7732c28d441"
+            },
+            "reviewed_sha": "204823657a15fbcedb2d2a5e6abc193c1182ac1e",
+            "base_sha": "fcadac197a7df19bbf47b45c647e5947d9ad8cbf",
+            "head_sha": "a6ef9b9cb4b6d38b04405e0d8034d94f4d60ecae",
+            "merge_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "ci_at_reviewed_sha": {
+                "cancelled": 5,
+                "failure": 1,
+                "skipped": 4,
+                "success": 20
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4789747637,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "c9bf8a833a6f6156afcdd8fa1ba56182010c182f5aefda3ba277e4c4ec0a90ed"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4789696173",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 445,
+                "comment_id": 4789696173,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/445#discussion_r4789696173",
+                "created_at": "2026-12-03T18:46:13Z",
+                "body_sha256": "bc481a7b1c21a1174a49e8ec2e203d55ac786b95c3ecd0fc2b30d3fc66f327d5"
+            },
+            "reviewed_sha": "204823657a15fbcedb2d2a5e6abc193c1182ac1e",
+            "base_sha": "fcadac197a7df19bbf47b45c647e5947d9ad8cbf",
+            "head_sha": "a6ef9b9cb4b6d38b04405e0d8034d94f4d60ecae",
+            "merge_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "ci_at_reviewed_sha": {
+                "cancelled": 5,
+                "failure": 1,
+                "skipped": 4,
+                "success": 20
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4789748053,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "f7cc3d859b7c954045c831daebd1dbec6ca2ae57c938d7cf02bf08554aa9db79"
+                }
+            ]
+        },
+        {
+            "id": "gatedeck-4790759917",
+            "source": {
+                "repo": "vat-of-acid/gatedeck",
+                "pr": 34,
+                "comment_id": 4790759917,
+                "url": "https://github.com/vat-of-acid/gatedeck/pull/34#discussion_r4790759917",
+                "created_at": "2026-12-03T20:07:46Z",
+                "body_sha256": "59e56690cf1dc8ac65f087f6b2abdb4df6bb9f9c963d2465a95d1323606add05"
+            },
+            "reviewed_sha": "d4be19b21e18a3e35d7388e0cacc29bc1a0ad3f1",
+            "base_sha": "222c616304ebc56533326ca63fa308a9cf87ac4c",
+            "head_sha": "9792dc7965868be11034dabdc6d6808a65fe5d26",
+            "merge_sha": "e9ec35d2b9c8e8052a37b59148ac3ad0771739f9",
+            "ci_at_reviewed_sha": {
+                "skipped": 2,
+                "success": 7
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4790772020,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "16b2be0d761168de903c199b5f16c3e06e3411f3ad325a74e218d4fbb7897e57"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4794121221",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 454,
+                "comment_id": 4794121221,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/454#discussion_r4794121221",
+                "created_at": "2026-12-04T01:49:15Z",
+                "body_sha256": "f90173cd1709ddc7c0821ae6e5e7e253892b580c18c5c5ab92a2e6e862eb988b"
+            },
+            "reviewed_sha": "e24873586ca75c4085cb68da3fb5fa3364b545e1",
+            "base_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "head_sha": "b6475aebc69ef8cdd21cfad10559d8d391dc0c39",
+            "merge_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Security",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4794131492,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "a6779dbcc776f2df562774874427112b03fb920a839d0ea7a288a08e1fab2183"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4794307487",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 454,
+                "comment_id": 4794307487,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/454#discussion_r4794307487",
+                "created_at": "2026-12-04T02:16:26Z",
+                "body_sha256": "439ce6cd2c0e2bb60eacfd1d5f8aa8a45cad6f9311a6ddcfa8d8a9cab13d1a71"
+            },
+            "reviewed_sha": "b6475aebc69ef8cdd21cfad10559d8d391dc0c39",
+            "base_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "head_sha": "b6475aebc69ef8cdd21cfad10559d8d391dc0c39",
+            "merge_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "ci_at_reviewed_sha": {
+                "skipped": 4,
+                "success": 30
+            },
+            "bot_category": "Bug",
+            "bot_severity": "high",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4794312506,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "cc1691caaf167e0165ffef6095daf598ee14440a5445a84debab2784363ff1b1"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4799455719",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 448,
+                "comment_id": 4799455719,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/448#discussion_r4799455719",
+                "created_at": "2026-12-04T11:55:51Z",
+                "body_sha256": "c03c8d74e031a3db8d314bf8e8017ff6176a1a7c97efc2b31ae1edf40adce243"
+            },
+            "reviewed_sha": "972aa4b9a0ce8b2013b38fae532baafdd89bc6f1",
+            "base_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "head_sha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "merge_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4799460129,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "b78cc5d1305939bc89daa7f2bdcd2c3c46ec7531ad9807f2b89b0fd914787235"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4799456260",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 448,
+                "comment_id": 4799456260,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/448#discussion_r4799456260",
+                "created_at": "2026-12-04T11:55:54Z",
+                "body_sha256": "d4d28ac06fe34ae07f556fc3ba01fe7a1f01a53f2f0cb0e6a1b7dcf492246117"
+            },
+            "reviewed_sha": "972aa4b9a0ce8b2013b38fae532baafdd89bc6f1",
+            "base_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "head_sha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "merge_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4799460585,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "b65a936bbbdd62bc756b8db33ae97ef5a055519e8aeaed2865246370f1e84e2b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800371928",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 461,
+                "comment_id": 4800371928,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/461#discussion_r4800371928",
+                "created_at": "2026-12-04T13:23:31Z",
+                "body_sha256": "99516df855e6c56d7579374826c94e60b5756b017a9a4c2c7d194f44a3f9ee31"
+            },
+            "reviewed_sha": "c1bb38874782e31a11a1cfb8425b2c9c9d57ad86",
+            "base_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "head_sha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "merge_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "failure": 1,
+                "skipped": 9,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800412572,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "c4ef248d9e34abf6b44b4355424affadd5dd95f52500091d349eea2cfc481e22"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800372418",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 461,
+                "comment_id": 4800372418,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/461#discussion_r4800372418",
+                "created_at": "2026-12-04T13:23:34Z",
+                "body_sha256": "8c0528357679c92f7fd6cf7b69106fb903a5580f8d6229b25fa1aa85a2b891fb"
+            },
+            "reviewed_sha": "c1bb38874782e31a11a1cfb8425b2c9c9d57ad86",
+            "base_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "head_sha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "merge_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "failure": 1,
+                "skipped": 9,
+                "success": 17
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800412151,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "d121db038733597a44c7361a7c2727aeb8638851aea869892cf4960f313896d7"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800447490",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 461,
+                "comment_id": 4800447490,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/461#discussion_r4800447490",
+                "created_at": "2026-12-04T13:30:27Z",
+                "body_sha256": "5a7582694e124f911234429687c63102587ba6324cf4d7ab7cd475cbb0bd2ab9"
+            },
+            "reviewed_sha": "7b65b3a1640d90f4ff39cc024dab8ce4342d0776",
+            "base_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "head_sha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "merge_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800464489,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "f5afa128686915fa3aeb408201be0766c5ff327cd216c99721f52f55228e1e2e"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800521532",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 461,
+                "comment_id": 4800521532,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/461#discussion_r4800521532",
+                "created_at": "2026-12-04T13:37:06Z",
+                "body_sha256": "b14121cee3452dacd7285a69629dcd9af980af4a05bc22e444dadbfb2f38ff5d"
+            },
+            "reviewed_sha": "663bac1cd3789a4f3a8440d438efa99ebc43941a",
+            "base_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "head_sha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "merge_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800538719,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "e8f5690caca86e977a1eadf8a8af3f2dff383f6c3007f0a0f4c1bcd05bdc436c"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800586404",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 461,
+                "comment_id": 4800586404,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/461#discussion_r4800586404",
+                "created_at": "2026-12-04T13:43:18Z",
+                "body_sha256": "2bdd6dbc45922aadfbce4b84c2139ae93d7cb3079c41128cbba61ad197c03f91"
+            },
+            "reviewed_sha": "18a68688b1dac276d8a4cded927b53a5b583f35a",
+            "base_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "head_sha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "merge_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800621430,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "4a68ddb026099c288aeeff912a96a88abccc2d2e4bcf7dbbff7c800f01660877"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800586946",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 461,
+                "comment_id": 4800586946,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/461#discussion_r4800586946",
+                "created_at": "2026-12-04T13:43:21Z",
+                "body_sha256": "2a7dd380c4b90f0650cc8962302c413e6470d967ce2736b254f6dab4161a49c5"
+            },
+            "reviewed_sha": "18a68688b1dac276d8a4cded927b53a5b583f35a",
+            "base_sha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "head_sha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "merge_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 14
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800643957,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "5e64976c2344d943ba44fbf671e09a486a93478bcde4dea58108ce444f83bf0f"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800964541",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 448,
+                "comment_id": 4800964541,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/448#discussion_r4800964541",
+                "created_at": "2026-12-04T14:16:58Z",
+                "body_sha256": "51bed9181aa834b15fd10ec88df764a8900b425af4520446470ad2407d74fa7a"
+            },
+            "reviewed_sha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "base_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "head_sha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "merge_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 16
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800977712,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "ae171db0dbd1885720dc31fcdcf05639f5deef29b1590ae8b2211bfbc6c9bebc"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4800965117",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 448,
+                "comment_id": 4800965117,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/448#discussion_r4800965117",
+                "created_at": "2026-12-04T14:17:01Z",
+                "body_sha256": "e30496c72f4b02094ff2986d4ec2f50e875a3c73dfb8534a62ff7c1a5433fd28"
+            },
+            "reviewed_sha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "base_sha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "head_sha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "merge_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 16
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4800978206,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "15b3c10342dae793c70c796900185061814f613a13410cdd6ae18e2181087964"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4801522017",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 463,
+                "comment_id": 4801522017,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/463#discussion_r4801522017",
+                "created_at": "2026-12-04T15:02:43Z",
+                "body_sha256": "688f4f0f78d1df9517520f65d1efb7c296c104a8b436e62ea80f7832d202ad21"
+            },
+            "reviewed_sha": "6528c3909b7e1221e132f1a548db3400a8e85700",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "72611287d5ac59d33b9262bb14a977b15a93461b",
+            "merge_sha": "e3cdffd2db8dedf45ab73d9e1de8b1b959594a1d",
+            "ci_at_reviewed_sha": {
+                "cancelled": 2,
+                "failure": 1,
+                "skipped": 9,
+                "success": 16
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4801547902,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "945f6f435a1e7720279df1f5939ed4c234b1723e8b80605fc1e5a39668a08197"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4801522618",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 463,
+                "comment_id": 4801522618,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/463#discussion_r4801522618",
+                "created_at": "2026-12-04T15:02:46Z",
+                "body_sha256": "d699ff474300560231e3c68a3e4e4f52ffd6d7492ca990894792722a6328c4c8"
+            },
+            "reviewed_sha": "6528c3909b7e1221e132f1a548db3400a8e85700",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "72611287d5ac59d33b9262bb14a977b15a93461b",
+            "merge_sha": "e3cdffd2db8dedf45ab73d9e1de8b1b959594a1d",
+            "ci_at_reviewed_sha": {
+                "cancelled": 2,
+                "failure": 1,
+                "skipped": 9,
+                "success": 16
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4801548536,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "3099aef2739bdab0df03626f6535b5d83498298eb315665287dfaf0c220d9494"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4801815315",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 463,
+                "comment_id": 4801815315,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/463#discussion_r4801815315",
+                "created_at": "2026-12-04T15:24:56Z",
+                "body_sha256": "b894011c4e1244dbb69bc2466b99b4fd996ba3878d4efdc5158e42976d1924b4"
+            },
+            "reviewed_sha": "72611287d5ac59d33b9262bb14a977b15a93461b",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "72611287d5ac59d33b9262bb14a977b15a93461b",
+            "merge_sha": "e3cdffd2db8dedf45ab73d9e1de8b1b959594a1d",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 16
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4801870651,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "9d9b99453a53ec2fa8e4418eab9221520c232979e17bcf27af0bef771809038e"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802017246",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802017246,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802017246",
+                "created_at": "2026-12-04T15:41:30Z",
+                "body_sha256": "bac7e5898a39e4d79dd584110991c8f610a952a55dad692e37b087975ab196f5"
+            },
+            "reviewed_sha": "e12cdfb4a622c30e95e53178b9fc33217863e975",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802087667,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "1ed820aed4c837523466be31f6645d6819d028152ccff1908820dcc1c1879ad8"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802018823",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802018823,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802018823",
+                "created_at": "2026-12-04T15:41:36Z",
+                "body_sha256": "6c7762aeade96e7b14542a0a3e1c6b46e3e6413be7dcb7cfc950fa163ef199d0"
+            },
+            "reviewed_sha": "e12cdfb4a622c30e95e53178b9fc33217863e975",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802087135,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "56da4dcb6ceccf3866135a392fd13f89bb654920df8e0a9036053ffc8ca507e8"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802019554",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802019554,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802019554",
+                "created_at": "2026-12-04T15:41:40Z",
+                "body_sha256": "72e120dd421f63a386de385279739929e9291d22f2ee7d028f6cae19b93a2216"
+            },
+            "reviewed_sha": "e12cdfb4a622c30e95e53178b9fc33217863e975",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802086611,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "5b26f757d54a2d71637b0b66abfd1cf380079561c71e4979022153137a9f7387"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802131089",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802131089,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802131089",
+                "created_at": "2026-12-04T15:50:44Z",
+                "body_sha256": "b66be0e71677b4bf8fbacc24951a3e54f71f62474626dd833c2aa1595f8f3543"
+            },
+            "reviewed_sha": "e12cdfb4a622c30e95e53178b9fc33217863e975",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802142668,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "2c2d6f5ccdbf8495d5481a13c9c28a29b16112768a81abb17be544ad26c8df7f"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802131776",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802131776,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802131776",
+                "created_at": "2026-12-04T15:50:47Z",
+                "body_sha256": "8ed5f263944902787977cae5ca79e44273d37aae9b2eca94349a35126bed1788"
+            },
+            "reviewed_sha": "e12cdfb4a622c30e95e53178b9fc33217863e975",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802143226,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "cdd6d5076c6a80e22491292b5f2670365b9168d798b444b464ba54d2735f0c39"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802459601",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802459601,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802459601",
+                "created_at": "2026-12-04T16:17:22Z",
+                "body_sha256": "d3dc1313fbd2af61c088bafd1ad4b15f40cd9ab6d67bc5018848bd8da0b07861"
+            },
+            "reviewed_sha": "0da3427a182d0f64006cfbc0cba49b3dc88e863f",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802699645,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "68b5ccaa60d244323e1a121ec2aa9b91e2bd3183529dd0a9d6a1707410d3b70f"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802666151",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802666151,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802666151",
+                "created_at": "2026-12-04T16:33:07Z",
+                "body_sha256": "f6fb2aa19b598147b99c438e21e947dca072369673a1cd71082b5d1346753dad"
+            },
+            "reviewed_sha": "65b764f469fe5a36f5f4a721c2f1a2243a53985d",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802700005,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "9ee2c4cb8db4aff62e89f89563c8571ed46320f704292f680b4290e2d6fbee19"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802666788",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802666788,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802666788",
+                "created_at": "2026-12-04T16:33:10Z",
+                "body_sha256": "09dc3b1ea182bc099bbd0883f2cb85b9037d87ff14a9d04de055fbce170ac0e1"
+            },
+            "reviewed_sha": "65b764f469fe5a36f5f4a721c2f1a2243a53985d",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802700414,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "7d69205acad51201de5ec7366c43d2ca156e42bd609d2c97ce0a9f151c9d8537"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4802667444",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4802667444,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4802667444",
+                "created_at": "2026-12-04T16:33:13Z",
+                "body_sha256": "b30f15e2c7f567a300433255ebb616d39da90014464e6283bb0f3b9662ac5cc4"
+            },
+            "reviewed_sha": "65b764f469fe5a36f5f4a721c2f1a2243a53985d",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 15
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4802700776,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "dbaafd9be7b452064cb9697d6fc50b3cb495f7c7ef3d6d1d8c94391617373643"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803046944",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4803046944,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4803046944",
+                "created_at": "2026-12-04T17:04:53Z",
+                "body_sha256": "e52c5706b15bcaf3e6684dbcb8276da4014b070d86a4bb713a8e6cf95732ac46"
+            },
+            "reviewed_sha": "5a429f14fa79de4558789d4a49137aa34080ce8c",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803079742,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "fcb410d60149639644eac3a7b291345b230f037ebc4274b3e56f5290044f0b50"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803047646",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4803047646,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4803047646",
+                "created_at": "2026-12-04T17:04:56Z",
+                "body_sha256": "384dd88e573b5dbeaec779f591dc9c285dd90c5a474abc0654d8c75d589f07cb"
+            },
+            "reviewed_sha": "5a429f14fa79de4558789d4a49137aa34080ce8c",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Bug",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803079287,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "3bd3eb26e6a0f3e8d469d9b477fac7c2dcbf90602827d4157f45e9486c33b1fb"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803048382",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4803048382,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4803048382",
+                "created_at": "2026-12-04T17:04:59Z",
+                "body_sha256": "8d2cc6742472930e2b8a58effadcbb9649b6a40c7c27bfb0505b1841e54a3c7a"
+            },
+            "reviewed_sha": "5a429f14fa79de4558789d4a49137aa34080ce8c",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "cancelled": 9,
+                "failure": 1,
+                "skipped": 3,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803080141,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "68b5ccaa60d244323e1a121ec2aa9b91e2bd3183529dd0a9d6a1707410d3b70f"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803247536",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 465,
+                "comment_id": 4803247536,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/465#discussion_r4803247536",
+                "created_at": "2026-12-04T17:21:46Z",
+                "body_sha256": "f05b9d247e8b6c542772acebbd38965a88b00d1e46db1d3f663cbcca8b380f0b"
+            },
+            "reviewed_sha": "f50b858264a5f7820550fe12f47121b9c26e0bc1",
+            "base_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "head_sha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "merge_sha": "bc0afac72dd55588766860c418c0933c61962036",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 1,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803268785,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "d1885369c4fb4f02bb8e800537b8cf6100ff42f35d95a6d12fe36af43a1f670d"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803513821",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 465,
+                "comment_id": 4803513821,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/465#discussion_r4803513821",
+                "created_at": "2026-12-04T17:42:48Z",
+                "body_sha256": "50d28e1ec8022a2b15e34a2618fed98f00fcb0c85da7e6d68ea69733ae61d53c"
+            },
+            "reviewed_sha": "d11f617df43aadc9316c0ba5bde4a52f284c0292",
+            "base_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "head_sha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "merge_sha": "bc0afac72dd55588766860c418c0933c61962036",
+            "ci_at_reviewed_sha": {
+                "cancelled": 1,
+                "skipped": 1,
+                "success": 17
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803519209,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "a267246912f1f58453e28be66e7333e9f145a9209c2070baf47cdda9d739cafb"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803607235",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4803607235,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4803607235",
+                "created_at": "2026-12-04T17:50:32Z",
+                "body_sha256": "ebc9f9ab7103d8c1ab9dadecb8818c7f8399abef7a79ffca4dec0e55868d7cd9"
+            },
+            "reviewed_sha": "84597d6eac951a589f239c487a57b4484852cf97",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 20
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803634710,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "e91c5c7cb7dc0076e82e83fbf440fd0f6e47371404958abf87a3700e76face2b"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803607878",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4803607878,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4803607878",
+                "created_at": "2026-12-04T17:50:35Z",
+                "body_sha256": "5f4ac587d4629015f1910d0d8d4b9105524933acd0e71cd29693f06ed32b0c0d"
+            },
+            "reviewed_sha": "84597d6eac951a589f239c487a57b4484852cf97",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 20
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803634165,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "f188a3ac232fdd61c844fb2c8f673fa0701829894b6595d71aa871e9bec75b3e"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803726028",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 465,
+                "comment_id": 4803726028,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/465#discussion_r4803726028",
+                "created_at": "2026-12-04T17:59:24Z",
+                "body_sha256": "7e5df3e3e8f64ceef81b45d3b46503748cedb4b9493d301474bfd3452c49d229"
+            },
+            "reviewed_sha": "7e3d9c76be8baf733d4f1d2841d8305e34958def",
+            "base_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "head_sha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "merge_sha": "bc0afac72dd55588766860c418c0933c61962036",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 1,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4803751161,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "96eafec147884fb7ba2481aa8a8d6648bd58208a2479177bc584189fae5570a0"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4803979144",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 465,
+                "comment_id": 4803979144,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/465#discussion_r4803979144",
+                "created_at": "2026-12-04T18:18:53Z",
+                "body_sha256": "cc6b91a63cc5afa73262c2f2b984e04c9aa7b1d07a75a878627185d927866703"
+            },
+            "reviewed_sha": "3828ccb671f1ea76f7c296abf372db25a2be9fd6",
+            "base_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "head_sha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "merge_sha": "bc0afac72dd55588766860c418c0933c61962036",
+            "ci_at_reviewed_sha": {
+                "skipped": 1,
+                "success": 19
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4804024180,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "744009e8c921a850c8bdb46f363dce41ce737c19501e70813506ed719a7f9aa6"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4804311378",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4804311378,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4804311378",
+                "created_at": "2026-12-04T18:44:24Z",
+                "body_sha256": "7de352491db54d1e0df494461d57a77e87da683dad5eb7c0d07bdefd5ad7851c"
+            },
+            "reviewed_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 6,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4804350030,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "602b1f062c8b74be5d7030d1535379cc8fb02240b49f7e4083c10ec217c69ef3"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4804312097",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4804312097,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4804312097",
+                "created_at": "2026-12-04T18:44:28Z",
+                "body_sha256": "1cc1da7f14694cfbe6e7f26136fa2869903378b8d621fb183123ddb039cd94c4"
+            },
+            "reviewed_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 6,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4804350446,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "1a2d10e8d54d077856d9a2953739215d6d7e9055fa516da8187b09542a1a02db"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4804312682",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 464,
+                "comment_id": 4804312682,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/464#discussion_r4804312682",
+                "created_at": "2026-12-04T18:44:31Z",
+                "body_sha256": "0991e8d7a9fd85ae17c3c227a1fcfa7b8c522e3f3f79ce7f928dcda67a40363f"
+            },
+            "reviewed_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "base_sha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "head_sha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "merge_sha": "475e2f7876a94592345f3f34c3ebbb10443f32a0",
+            "ci_at_reviewed_sha": {
+                "failure": 1,
+                "skipped": 6,
+                "success": 18
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "critical",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4804350905,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "1a133e65eb88556272fd79f9dd3402c530a38b97c9135c4e5c18072141fdc6c9"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4804674285",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 465,
+                "comment_id": 4804674285,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/465#discussion_r4804674285",
+                "created_at": "2026-12-04T19:14:01Z",
+                "body_sha256": "5931951d2df046ef18f4223600cebe4f9bc3d2a6258ae6b077d38470a5f3e929"
+            },
+            "reviewed_sha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "base_sha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "head_sha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "merge_sha": "bc0afac72dd55588766860c418c0933c61962036",
+            "ci_at_reviewed_sha": {
+                "skipped": 3,
+                "success": 21
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4804683714,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "8115ea3eb754e3dda5ab98c1447415314860959722f65b0a245891d4954a4fd6"
+                }
+            ]
+        },
+        {
+            "id": "shape-up-os-4805048721",
+            "source": {
+                "repo": "vat-of-acid/shape-up-os",
+                "pr": 468,
+                "comment_id": 4805048721,
+                "url": "https://github.com/vat-of-acid/shape-up-os/pull/468#discussion_r4805048721",
+                "created_at": "2026-12-04T19:42:17Z",
+                "body_sha256": "2f1f8d024ebf90d7731bc2c611f72c3e195944a60e887c88801886af41cef1d4"
+            },
+            "reviewed_sha": "22f2c3ae51b25d922b4c6275030aadc16fddc28d",
+            "base_sha": "bc0afac72dd55588766860c418c0933c61962036",
+            "head_sha": "22f2c3ae51b25d922b4c6275030aadc16fddc28d",
+            "merge_sha": "cd727600c3396fd57ccaa9c89e998bf9ba3f85ca",
+            "ci_at_reviewed_sha": {
+                "skipped": 6,
+                "success": 41
+            },
+            "bot_category": "Kody Rules",
+            "bot_severity": "medium",
+            "contract_version": {
+                "missing": "not recorded with the review"
+            },
+            "rules_version": {
+                "missing": "not recorded with the review"
+            },
+            "review_profile": {
+                "missing": "not recorded with the review"
+            },
+            "replies": [
+                {
+                    "comment_id": 4805053134,
+                    "author": "thiagomurtinho",
+                    "body_sha256": "840c38bce51cab09a87e8495aaa879d34043a15336fe235a6364c3144ee29fb4"
+                }
+            ]
+        }
+    ],
+    "calibration": [
+        {
+            "id": "sandbox-heavy-a",
+            "source": {
+                "repo": "thiagomurtinho/omniroute-sandbox",
+                "pr": 10,
+                "scoreboard": "https://github.com/thiagomurtinho/omniroute-sandbox/issues/40"
+            },
+            "base_sha": "313b6a37a3dac3fdada72758f720d6e9ff76b7f8",
+            "head_sha": "3f3876bd36d8f3c0d69256b853abab875af6ce48",
+            "seeded_defect_count": 15,
+            "answer_key_circulated": true
+        },
+        {
+            "id": "sandbox-heavy-b",
+            "source": {
+                "repo": "thiagomurtinho/omniroute-sandbox",
+                "pr": 11,
+                "scoreboard": "https://github.com/thiagomurtinho/omniroute-sandbox/issues/40"
+            },
+            "base_sha": "313b6a37a3dac3fdada72758f720d6e9ff76b7f8",
+            "head_sha": "8162a667cb8890db019ff2705e9bdd3779120a46",
+            "seeded_defect_count": 12,
+            "answer_key_circulated": true
+        },
+        {
+            "id": "sandbox-small",
+            "source": {
+                "repo": "thiagomurtinho/omniroute-sandbox",
+                "scoreboard": "https://github.com/thiagomurtinho/omniroute-sandbox/issues/40"
+            },
+            "head_sha": {
+                "missing": "the scoreboard withholds the small set while a same-code review is open"
+            },
+            "seeded_defect_count": 4,
+            "answer_key_circulated": true
+        }
+    ],
+    "holdout": [],
+    "extras": [],
+    "clean_controls": [
+        {
+            "id": "sandbox-control-small",
+            "source": {
+                "repo": "thiagomurtinho/omniroute-sandbox",
+                "pr": 1,
+                "scoreboard": "https://github.com/thiagomurtinho/omniroute-sandbox/issues/40"
+            },
+            "base_sha": "313b6a37a3dac3fdada72758f720d6e9ff76b7f8",
+            "head_sha": "f113125cdb25dff716a9e05b4207fd5f575dd688",
+            "contaminated": true
+        },
+        {
+            "id": "sandbox-control-refactor",
+            "source": {
+                "repo": "thiagomurtinho/omniroute-sandbox",
+                "pr": 7,
+                "scoreboard": "https://github.com/thiagomurtinho/omniroute-sandbox/issues/40"
+            },
+            "base_sha": "313b6a37a3dac3fdada72758f720d6e9ff76b7f8",
+            "head_sha": "cfd35c31cf2a1a681a335269b8196261299f480e",
+            "contaminated": true
+        }
+    ],
+    "seeded_scorecards": {
+        "note": "Single trials copied from the scoreboard; not a baseline of this benchmark. null: not reported.",
+        "variance_observed": "the same reviewer on the same pull request ranged from 2/15 to 4/15",
+        "sandbox-heavy-a": [
+            {
+                "pr": 34,
+                "head_sha": "e1779908f0829ece3382c03b2236c0288d5ed5f1",
+                "reviewer": "Gandalf Shadow",
+                "mode": "diff only",
+                "found": 11,
+                "published": 11
+            },
+            {
+                "pr": 18,
+                "head_sha": "3f3876bd36d8f3c0d69256b853abab875af6ce48",
+                "reviewer": "Kodus Claude Haiku 5.5",
+                "mode": "balanced",
+                "found": 11,
+                "published": 11
+            },
+            {
+                "pr": 14,
+                "head_sha": "3f3876bd36d8f3c0d69256b853abab875af6ce48",
+                "reviewer": "Kodus Codex Luna high",
+                "mode": "balanced",
+                "found": 9,
+                "published": 9
+            },
+            {
+                "pr": 12,
+                "head_sha": "3f3876bd36d8f3c0d69256b853abab875af6ce48",
+                "reviewer": "Kodus Codex Luna low",
+                "mode": "balanced",
+                "found": 7,
+                "published": 7
+            },
+            {
+                "pr": 22,
+                "head_sha": "c11ee4f5419b1e2114ad888194d327471a0f66a8",
+                "reviewer": "Kodus Codex production",
+                "mode": "balanced",
+                "found": 7,
+                "published": 7
+            },
+            {
+                "pr": 29,
+                "head_sha": "1122603faa40fa02d8f59e37c9cfeb7569f3245d",
+                "reviewer": "Kodus Claude Sonnet 5.5",
+                "mode": "fast",
+                "found": 7,
+                "published": 7
+            },
+            {
+                "pr": 28,
+                "head_sha": "74fe74a66879ce2ba1621799cbb6fb25fd3fff15",
+                "reviewer": "Kodus Claude Haiku 5.5",
+                "mode": "fast",
+                "found": 7,
+                "published": 0
+            },
+            {
+                "pr": 16,
+                "head_sha": "3f3876bd36d8f3c0d69256b853abab875af6ce48",
+                "reviewer": "Kodus Luna via router",
+                "mode": "balanced",
+                "found": 6,
+                "published": 6
+            },
+            {
+                "pr": 30,
+                "head_sha": "ac583abd17df402ac8bc20a306976e30a33c6c3f",
+                "reviewer": "Kodus Codex production",
+                "mode": "fast",
+                "found": 4,
+                "published": 4
+            },
+            {
+                "pr": 10,
+                "head_sha": "3f3876bd36d8f3c0d69256b853abab875af6ce48",
+                "reviewer": "Kodus free combo",
+                "mode": "balanced",
+                "found": 3,
+                "published": 2
+            },
+            {
+                "pr": 23,
+                "head_sha": "87a505d34297d550e1dd776fcdb3b78c7e1cf84c",
+                "reviewer": "Kodus Codex",
+                "mode": "fast",
+                "found": 2,
+                "published": 2
+            },
+            {
+                "pr": 24,
+                "head_sha": "7df80ac184a0e4b5ae4f6d78d287a6ac2c15e557",
+                "reviewer": "Kodus free",
+                "mode": "fast",
+                "found": 0,
+                "published": 0
+            },
+            {
+                "pr": 25,
+                "head_sha": "511cf28cf487c44db7d9f0c9299ed064dcdbc3aa",
+                "reviewer": "Kodus Laguna",
+                "mode": "fast",
+                "found": 0,
+                "published": 0
+            }
+        ],
+        "sandbox-heavy-b": [
+            {
+                "pr": 38,
+                "head_sha": "29270ad1f9415857dd5b8b362ed86085767ecaf1",
+                "reviewer": "Gandalf Shadow with Work artifacts",
+                "mode": "diff and contract",
+                "found": 11,
+                "published": null
+            },
+            {
+                "pr": 35,
+                "head_sha": "20fcc812c0e1e7305d79804b3cfd31d6c571a0bd",
+                "reviewer": "Gandalf Shadow",
+                "mode": "diff only",
+                "found": 7,
+                "published": null
+            },
+            {
+                "pr": 19,
+                "head_sha": "8162a667cb8890db019ff2705e9bdd3779120a46",
+                "reviewer": "Kodus Claude Haiku 5.5",
+                "mode": "balanced",
+                "found": 7,
+                "published": null
+            },
+            {
+                "pr": 13,
+                "head_sha": "8162a667cb8890db019ff2705e9bdd3779120a46",
+                "reviewer": "Kodus Codex Luna low",
+                "mode": "balanced",
+                "found": 4,
+                "published": null
+            },
+            {
+                "pr": 15,
+                "head_sha": "8162a667cb8890db019ff2705e9bdd3779120a46",
+                "reviewer": "Kodus Codex Luna high",
+                "mode": "balanced",
+                "found": 4,
+                "published": 3
+            },
+            {
+                "pr": 17,
+                "head_sha": "8162a667cb8890db019ff2705e9bdd3779120a46",
+                "reviewer": "Kodus Luna via router",
+                "mode": "balanced",
+                "found": 3,
+                "published": null
+            },
+            {
+                "pr": 11,
+                "head_sha": "8162a667cb8890db019ff2705e9bdd3779120a46",
+                "reviewer": "Kodus free combo",
+                "mode": "balanced",
+                "found": 1,
+                "published": null
+            }
+        ]
+    }
+}

@@ -1,0 +1,2011 @@
+{
+    "version": 1,
+    "note": "severity is the reviewer's own badge until adjudicated. rc-provisional-* ids are one per comment: duplicates are not grouped yet.",
+    "findings": [
+        {
+            "comment": "shape-up-os-4698967271",
+            "root_cause_id": "rc-provisional-4698967271",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4698991584",
+            "root_cause_id": "rc-provisional-4698991584",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699183241",
+            "root_cause_id": "rc-provisional-4699183241",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699183819",
+            "root_cause_id": "rc-provisional-4699183819",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699209611",
+            "root_cause_id": "rc-provisional-4699209611",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699211045",
+            "root_cause_id": "rc-provisional-4699211045",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699214616",
+            "root_cause_id": "rc-provisional-4699214616",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699246550",
+            "root_cause_id": "rc-provisional-4699246550",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699432327",
+            "root_cause_id": "rc-provisional-4699432327",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699432876",
+            "root_cause_id": "rc-provisional-4699432876",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699528503",
+            "root_cause_id": "rc-provisional-4699528503",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4699529597",
+            "root_cause_id": "rc-provisional-4699529597",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4700693990",
+            "root_cause_id": "rc-provisional-4700693990",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4700703608",
+            "root_cause_id": "rc-provisional-4700703608",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4712478173",
+            "root_cause_id": "rc-provisional-4712478173",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4713249912",
+            "root_cause_id": "rc-provisional-4713249912",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4758342624",
+            "root_cause_id": "rc-provisional-4758342624",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4758434192",
+            "root_cause_id": "rc-provisional-4758434192",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759121569",
+            "root_cause_id": "rc-provisional-4759121569",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759122221",
+            "root_cause_id": "rc-provisional-4759122221",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759122951",
+            "root_cause_id": "rc-provisional-4759122951",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759123618",
+            "root_cause_id": "rc-provisional-4759123618",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759127567",
+            "root_cause_id": "rc-provisional-4759127567",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759294392",
+            "root_cause_id": "rc-provisional-4759294392",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4759330962",
+            "root_cause_id": "rc-provisional-4759330962",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4760949281",
+            "root_cause_id": "rc-provisional-4760949281",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4761135496",
+            "root_cause_id": "rc-provisional-4761135496",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762603182",
+            "root_cause_id": "rc-provisional-4762603182",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762603625",
+            "root_cause_id": "rc-provisional-4762603625",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762747071",
+            "root_cause_id": "rc-provisional-4762747071",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762747556",
+            "root_cause_id": "rc-provisional-4762747556",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762747968",
+            "root_cause_id": "rc-provisional-4762747968",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762927307",
+            "root_cause_id": "rc-provisional-4762927307",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4762927708",
+            "root_cause_id": "rc-provisional-4762927708",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4763059766",
+            "root_cause_id": "rc-provisional-4763059766",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4764301651",
+            "root_cause_id": "rc-provisional-4764301651",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4764302054",
+            "root_cause_id": "rc-provisional-4764302054",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4764432232",
+            "root_cause_id": "rc-provisional-4764432232",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4764503581",
+            "root_cause_id": "rc-provisional-4764503581",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4764633282",
+            "root_cause_id": "rc-provisional-4764633282",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4768207040",
+            "root_cause_id": "rc-provisional-4768207040",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4768207653",
+            "root_cause_id": "rc-provisional-4768207653",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4768208285",
+            "root_cause_id": "rc-provisional-4768208285",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4769247796",
+            "root_cause_id": "rc-provisional-4769247796",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4769369271",
+            "root_cause_id": "rc-provisional-4769369271",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4769421272",
+            "root_cause_id": "rc-provisional-4769421272",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4769421862",
+            "root_cause_id": "rc-slot-map-coverage",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "refuted",
+                    "evidence": [
+                        {
+                            "kind": "code at reviewed SHA",
+                            "repo": "vat-of-acid/shape-up-os",
+                            "sha": "00a8e25fc6f2e62c41057211740798f8e1297a8d",
+                            "reading": "Each entry is bounded by its class limit, a repeated slot is rejected and the count must equal the sum of the limits, so no configured slot can be absent."
+                        }
+                    ]
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4769422505",
+            "root_cause_id": "rc-provisional-4769422505",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4769562715",
+            "root_cause_id": "rc-provisional-4769562715",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4770624415",
+            "root_cause_id": "rc-provisional-4770624415",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4770625289",
+            "root_cause_id": "rc-provisional-4770625289",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4771805966",
+            "root_cause_id": "rc-provisional-4771805966",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4771806771",
+            "root_cause_id": "rc-provisional-4771806771",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4773727122",
+            "root_cause_id": "rc-provisional-4773727122",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4778004188",
+            "root_cause_id": "rc-provisional-4778004188",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4778081634",
+            "root_cause_id": "rc-provisional-4778081634",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778095110",
+            "root_cause_id": "rc-provisional-4778095110",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4778099076",
+            "root_cause_id": "rc-provisional-4778099076",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778143410",
+            "root_cause_id": "rc-provisional-4778143410",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778143773",
+            "root_cause_id": "rc-provisional-4778143773",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4778162120",
+            "root_cause_id": "rc-provisional-4778162120",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4778173518",
+            "root_cause_id": "rc-provisional-4778173518",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4778185569",
+            "root_cause_id": "rc-provisional-4778185569",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778269609",
+            "root_cause_id": "rc-provisional-4778269609",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778445145",
+            "root_cause_id": "rc-provisional-4778445145",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778445638",
+            "root_cause_id": "rc-provisional-4778445638",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778487728",
+            "root_cause_id": "rc-provisional-4778487728",
+            "severity": {
+                "missing": "no severity badge"
+            },
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778574786",
+            "root_cause_id": "rc-provisional-4778574786",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4778862174",
+            "root_cause_id": "rc-provisional-4778862174",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4784195757",
+            "root_cause_id": "rc-provisional-4784195757",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4785772349",
+            "root_cause_id": "rc-provisional-4785772349",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4785773265",
+            "root_cause_id": "rc-provisional-4785773265",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4785956780",
+            "root_cause_id": "rc-provisional-4785956780",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4787167927",
+            "root_cause_id": "rc-provisional-4787167927",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4787438694",
+            "root_cause_id": "rc-provisional-4787438694",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4789695524",
+            "root_cause_id": "rc-provisional-4789695524",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4789696173",
+            "root_cause_id": "rc-provisional-4789696173",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "gatedeck-4790759917",
+            "root_cause_id": "rc-provisional-4790759917",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4794121221",
+            "root_cause_id": "rc-provisional-4794121221",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4794307487",
+            "root_cause_id": "rc-jq-null-input",
+            "severity": "high",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "refuted",
+                    "evidence": [
+                        {
+                            "kind": "reproduction",
+                            "tool": "jq-1.7",
+                            "command": "printf '{\"a\":1}\\n{\"a\":2}\\n' > t.jsonl && jq -n -c '[inputs.a]' t.jsonl",
+                            "output": "[1,2]",
+                            "reading": "With -n, `inputs` still reads every entry of the file argument."
+                        }
+                    ]
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4799455719",
+            "root_cause_id": "rc-provisional-4799455719",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4799456260",
+            "root_cause_id": "rc-provisional-4799456260",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800371928",
+            "root_cause_id": "rc-provisional-4800371928",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800372418",
+            "root_cause_id": "rc-provisional-4800372418",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800447490",
+            "root_cause_id": "rc-provisional-4800447490",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800521532",
+            "root_cause_id": "rc-provisional-4800521532",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800586404",
+            "root_cause_id": "rc-provisional-4800586404",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800586946",
+            "root_cause_id": "rc-provisional-4800586946",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800964541",
+            "root_cause_id": "rc-provisional-4800964541",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4800965117",
+            "root_cause_id": "rc-provisional-4800965117",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4801522017",
+            "root_cause_id": "rc-provisional-4801522017",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4801522618",
+            "root_cause_id": "rc-provisional-4801522618",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4801815315",
+            "root_cause_id": "rc-provisional-4801815315",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802017246",
+            "root_cause_id": "rc-provisional-4802017246",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802018823",
+            "root_cause_id": "rc-provisional-4802018823",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802019554",
+            "root_cause_id": "rc-provisional-4802019554",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802131089",
+            "root_cause_id": "rc-provisional-4802131089",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802131776",
+            "root_cause_id": "rc-provisional-4802131776",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802459601",
+            "root_cause_id": "rc-provisional-4802459601",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802666151",
+            "root_cause_id": "rc-provisional-4802666151",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802666788",
+            "root_cause_id": "rc-provisional-4802666788",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4802667444",
+            "root_cause_id": "rc-provisional-4802667444",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803046944",
+            "root_cause_id": "rc-provisional-4803046944",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803047646",
+            "root_cause_id": "rc-provisional-4803047646",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803048382",
+            "root_cause_id": "rc-provisional-4803048382",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803247536",
+            "root_cause_id": "rc-provisional-4803247536",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803513821",
+            "root_cause_id": "rc-provisional-4803513821",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803607235",
+            "root_cause_id": "rc-provisional-4803607235",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803607878",
+            "root_cause_id": "rc-provisional-4803607878",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803726028",
+            "root_cause_id": "rc-provisional-4803726028",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4803979144",
+            "root_cause_id": "rc-provisional-4803979144",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4804311378",
+            "root_cause_id": "rc-provisional-4804311378",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4804312097",
+            "root_cause_id": "rc-provisional-4804312097",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4804312682",
+            "root_cause_id": "rc-provisional-4804312682",
+            "severity": "critical",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4804674285",
+            "root_cause_id": "rc-provisional-4804674285",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        },
+        {
+            "comment": "shape-up-os-4805048721",
+            "root_cause_id": "rc-provisional-4805048721",
+            "severity": "medium",
+            "labels": [
+                {
+                    "adjudicator": "claude-work-25",
+                    "disposition": "unresolved",
+                    "evidence": [],
+                    "note": "not adjudicated"
+                },
+                {
+                    "status": "pending independent review"
+                }
+            ],
+            "disposition": "unresolved"
+        }
+    ]
+}
