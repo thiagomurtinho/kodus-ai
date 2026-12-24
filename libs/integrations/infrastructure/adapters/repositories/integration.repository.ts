@@ -29,6 +29,11 @@ import { IIntegration } from '@libs/integrations/domain/integrations/interfaces/
 
 import { AuthIntegrationModel } from './schemas/authIntegration.model';
 import { IntegrationModel } from './schemas/integration.model';
+import { createLogger } from '@libs/core/log/logger';
+
+// A failure is reported through the logger, which keeps a statement's
+// bound values and a request's headers out of the output.
+const failureLogger = createLogger('IntegrationRepository');
 
 // Setups that raced before the team lock left duplicate pairs behind. Before
 // reads had an order, Postgres returned the lowest id, and the team's
@@ -87,7 +92,9 @@ export class IntegrationRepository implements IIntegrationRepository {
                     ...teamCondition,
                     ...authIntegrationCondition,
                 },
-                relations: ['authIntegration'],
+                relations: {
+                    authIntegration: true,
+                },
                 order: { createdAt: 'ASC' },
             };
 
@@ -96,7 +103,11 @@ export class IntegrationRepository implements IIntegrationRepository {
 
             return mapSimpleModelsToEntities(integration, IntegrationEntity);
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'find failed',
+                context: 'IntegrationRepository',
+                error,
+            });
         }
     }
 
@@ -137,7 +148,9 @@ export class IntegrationRepository implements IIntegrationRepository {
                     ...teamCondition,
                     ...authIntegrationCondition,
                 },
-                relations: ['authIntegration'],
+                relations: {
+                    authIntegration: true,
+                },
                 order: FIRST_ACTIVE,
             };
 
@@ -146,7 +159,11 @@ export class IntegrationRepository implements IIntegrationRepository {
 
             return mapSimpleModelToEntity(integration, IntegrationEntity);
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'findOne failed',
+                context: 'IntegrationRepository',
+                error,
+            });
         }
     }
 
@@ -165,7 +182,11 @@ export class IntegrationRepository implements IIntegrationRepository {
                 IntegrationEntity,
             );
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'findById failed',
+                context: 'IntegrationRepository',
+                error,
+            });
         }
     }
 
@@ -202,7 +223,11 @@ export class IntegrationRepository implements IIntegrationRepository {
                 );
             }
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'create failed',
+                context: 'IntegrationRepository',
+                error,
+            });
         }
     }
 
@@ -333,7 +358,11 @@ export class IntegrationRepository implements IIntegrationRepository {
 
             return undefined;
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'update failed',
+                context: 'IntegrationRepository',
+                error,
+            });
         }
     }
 
@@ -341,7 +370,11 @@ export class IntegrationRepository implements IIntegrationRepository {
         try {
             await this.integrationRepository.delete(uuid);
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'delete failed',
+                context: 'IntegrationRepository',
+                error,
+            });
             // Swallowing this error leaves a stale active integration behind
             // (e.g. when a remaining integration_config still references it),
             // which breaks reconnecting the provider later.
@@ -368,7 +401,10 @@ export class IntegrationRepository implements IIntegrationRepository {
                     } as any,
                     platform: platform,
                 },
-                relations: ['authIntegration', 'integrationConfigs'],
+                relations: {
+                    authIntegration: true,
+                    integrationConfigs: true,
+                },
                 order: {
                     updatedAt: 'DESC',
                 },
@@ -380,7 +416,11 @@ export class IntegrationRepository implements IIntegrationRepository {
 
             return mapSimpleModelToEntity(integration, IntegrationEntity);
         } catch (error) {
-            console.log(error);
+            failureLogger.error({
+                message: 'getFullIntegrationDetails failed',
+                context: 'IntegrationRepository',
+                error,
+            });
         }
     }
 }

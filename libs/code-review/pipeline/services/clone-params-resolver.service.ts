@@ -1,9 +1,24 @@
-import { Injectable } from '@nestjs/common';
+import { Inject, Injectable } from '@nestjs/common';
 import { createLogger } from '@libs/core/log/logger';
 import { PlatformType } from '@libs/core/domain/enums';
+import { OrganizationAndTeamData } from '@libs/core/infrastructure/config/types/general/organizationAndTeamData';
+import {
+    IIntegrationConfigService,
+    INTEGRATION_CONFIG_SERVICE_TOKEN,
+} from '@libs/integrations/domain/integrationConfigs/contracts/integration-config.service.contracts';
+import {
+    SelectedRepository,
+    selectedRepositoriesByFullName,
+    selectedRepositoriesOf,
+    storedFullNameOf,
+} from '@libs/integrations/domain/integrations/utils/selected-repositories';
 import { CodeReviewPipelineContext } from '../context/code-review-pipeline.context';
 import { CliReviewPipelineContext } from '@libs/cli-review/pipeline/context/cli-review-pipeline.context';
 import { CodeManagementService } from '@libs/platform/infrastructure/adapters/services/codeManagement.service';
+import {
+    isCommitId,
+    isFetchableRemote,
+} from '@libs/sandbox/domain/git-fetch-target';
 
 /**
  * Extract the host of a git remote, accepting both URL forms we deal with
@@ -73,12 +88,32 @@ export function parseGitRemoteUrl(
     return null;
 }
 
+/**
+ * A git address in one form, to compare a remote with a stored repository
+ * address: no scheme, no user, `host/path`, no `.git`, lower case.
+ */
+export function comparableGitAddress(url: string): string {
+    return url
+        .trim()
+        .toLowerCase()
+        .replace(/^[a-z][a-z0-9+.-]*:\/\//, '')
+        .replace(/^[^@/\s]+@/, '')
+        .replace(/^([^/:]+):(?!\d+(\/|$))/, '$1/')
+        .replace(/\/+$/, '')
+        .replace(/\.git$/, '');
+}
+
 @Injectable()
 export class CloneParamsResolverService {
     private readonly logger = createLogger(CloneParamsResolverService.name);
 
     constructor(
         private readonly codeManagementService: CodeManagementService,
+        @Inject(INTEGRATION_CONFIG_SERVICE_TOKEN)
+        private readonly integrationConfigService: Pick<
+            IIntegrationConfigService,
+            'findAllOfTeamByConfigKey'
+        >,
     ) {}
 
     /**
@@ -188,32 +223,59 @@ export class CloneParamsResolverService {
             // arrives with `inferredPlatform === GITHUB` from the hostname
             // check above, so `platform` needs no help here.
             try {
+                // The stored credential clones only a repository the
+                // workspace selected: the one the remote names, as stored,
+                // on the connection it is selected on. Any other remote is
+                // cloned without a credential, or not at all.
+                const selected = await this.selectedRepositoryOf(
+                    context.organizationAndTeamData,
+                    gitContext.remote,
+                    parsed,
+                );
+
+                if (!selected) {
+                    this.logger.warn({
+                        message:
+                            'The CLI remote is not a repository the workspace selected; cloning without the stored credential',
+                        context: CloneParamsResolverService.name,
+                        metadata: {
+                            organizationId:
+                                context.organizationAndTeamData?.organizationId,
+                            teamId: context.organizationAndTeamData?.teamId,
+                            remoteHost: extractRemoteHost(gitContext.remote),
+                        },
+                    });
+                }
+
                 // Passing an undefined platform is deliberate: getCloneParams
                 // then resolves the team's connected integration itself, which
                 // is the only thing that knows a self-managed host.
-                const cloneParams =
-                    await this.codeManagementService.getCloneParams(
-                        {
-                            repository: {
-                                id: '0',
-                                defaultBranch: branch,
-                                fullName: parsed.fullName,
-                                name: parsed.name,
-                            },
-                            organizationAndTeamData:
-                                context.organizationAndTeamData,
-                        },
-                        inferredPlatform,
-                    );
+                const cloneParams = selected
+                    ? await this.codeManagementService.getCloneParams(
+                          {
+                              repository: {
+                                  id: String(selected.repository.id),
+                                  defaultBranch: branch,
+                                  fullName: selected.fullName,
+                                  name: selected.fullName.split('/').pop(),
+                              },
+                              organizationAndTeamData: {
+                                  ...context.organizationAndTeamData,
+                                  integrationId: selected.integrationId,
+                              },
+                          },
+                          inferredPlatform,
+                      )
+                    : null;
 
-                if (cloneParams) {
+                // The stored credential travels only with the address the
+                // connection gives for the repository, never with the one
+                // the caller sent.
+                if (cloneParams?.url) {
                     authToken = cloneParams.auth?.token || '';
                     authUsername = cloneParams.auth?.username;
                     platform = cloneParams.provider ?? platform;
-
-                    if (cloneParams.url) {
-                        cloneUrl = cloneParams.url;
-                    }
+                    cloneUrl = cloneParams.url;
                 }
             } catch (error) {
                 this.logger.warn({
@@ -266,6 +328,26 @@ export class CloneParamsResolverService {
             }
         }
 
+        // The remote and the commit are whatever the caller sent. Git is
+        // handed an http(s) address and a full commit id, or nothing: the
+        // review still runs, without the sandbox-dependent stages.
+        const checkoutSha = gitContext.mergeBaseSha || undefined;
+        if (
+            !isFetchableRemote(cloneUrl) ||
+            (checkoutSha !== undefined && !isCommitId(checkoutSha))
+        ) {
+            this.logger.warn({
+                message: `The CLI sandbox remote or commit is not one git is given; skipping sandbox`,
+                context: CloneParamsResolverService.name,
+                metadata: {
+                    organizationAndTeamData: context.organizationAndTeamData,
+                    remoteHost: extractRemoteHost(cloneUrl),
+                    platform,
+                },
+            });
+            return null;
+        }
+
         return {
             url: cloneUrl,
             authToken,
@@ -273,7 +355,46 @@ export class CloneParamsResolverService {
             branch,
             prNumber: undefined,
             platform,
-            checkoutSha: gitContext.mergeBaseSha,
+            checkoutSha,
         };
+    }
+
+    /**
+     * The selected repository a remote names: the one stored with that
+     * address, else the one stored under that `owner/name` (a remote can
+     * reach the server by another host name). None when no repository, or
+     * more than one, matches.
+     */
+    private async selectedRepositoryOf(
+        organizationAndTeamData: OrganizationAndTeamData,
+        remote: string,
+        parsed: { fullName: string; name: string },
+    ): Promise<(SelectedRepository & { fullName: string }) | undefined> {
+        const selected = await selectedRepositoriesOf(
+            this.integrationConfigService,
+            organizationAndTeamData,
+        );
+        const address = comparableGitAddress(remote);
+        const byAddress = selected.filter(
+            (entry) =>
+                typeof entry.repository.http_url === 'string' &&
+                !!entry.repository.http_url &&
+                comparableGitAddress(entry.repository.http_url) === address,
+        );
+        const candidates = byAddress.length
+            ? byAddress
+            : selectedRepositoriesByFullName(selected, parsed.fullName);
+        if (candidates.length !== 1) {
+            return undefined;
+        }
+
+        const [match] = candidates;
+        const fullName =
+            storedFullNameOf(match.repository) ??
+            (typeof match.repository.http_url === 'string'
+                ? parseGitRemoteUrl(match.repository.http_url)?.fullName
+                : undefined) ??
+            match.repository.name;
+        return { ...match, fullName };
     }
 }

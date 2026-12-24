@@ -64,7 +64,7 @@ const makeStage = () => {
             updateCodeReview: jest.fn(),
             updateStageLog: jest.fn(),
         } as any,
-        { findByExternalId: jest.fn().mockResolvedValue(null) } as any,
+        { findForConnection: jest.fn().mockResolvedValue(null) } as any,
         reviewOrchestrator as any,
         {
             runLLMInSpan: jest.fn(async ({ runFn }: any) => runFn?.()),
@@ -168,6 +168,20 @@ const inlineSuggestionsOf = (result: any): any[] =>
     (result.fileAnalysisResults ?? []).flatMap(
         (f: any) => f.validSuggestionsToAnalyze ?? [],
     );
+
+// The Kody rule link is built on API_USER_INVITE_BASE_URL; the expected
+// comments use the relative link, so a developer's .env must not leak in.
+const inviteBaseUrl = process.env.API_USER_INVITE_BASE_URL;
+beforeAll(() => {
+    delete process.env.API_USER_INVITE_BASE_URL;
+});
+afterAll(() => {
+    if (inviteBaseUrl === undefined) {
+        delete process.env.API_USER_INVITE_BASE_URL;
+    } else {
+        process.env.API_USER_INVITE_BASE_URL = inviteBaseUrl;
+    }
+});
 
 let runSpy: jest.SpyInstance;
 beforeEach(() => {

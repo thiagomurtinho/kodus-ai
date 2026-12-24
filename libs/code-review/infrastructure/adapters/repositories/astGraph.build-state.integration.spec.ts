@@ -4,7 +4,8 @@ import { randomUUID } from 'node:crypto';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { DataSource, EntitySchema } from 'typeorm';
+import { EntitySchema } from 'typeorm';
+import { KodusDataSource } from '@libs/core/infrastructure/database/typeorm/kodus-data-source';
 
 import { EnqueueAstGraphUpdateOnMergedUseCase } from '@libs/code-review/application/use-cases/enqueue-ast-graph-update-on-merged.use-case';
 import { AstGraphBuildJobProcessor } from '@libs/code-review/workflow/ast-graph-build-job.processor';
@@ -21,7 +22,7 @@ import { AstNodeModel } from './schemas/astNode.model';
 import { AstGraphStatus, RepositoryModel } from './schemas/repository.model';
 
 const schema = `it_ast_state_${randomUUID().replace(/-/g, '')}`;
-const db = new DataSource({
+const db = new KodusDataSource({
     type: 'postgres',
     host: process.env.TEST_PG_HOST ?? 'localhost',
     port: Number(
@@ -103,6 +104,8 @@ function node(name: string): GraphNodeJson {
 
 (run ? describe : describe.skip)('graph build state in Postgres', () => {
     const repoId = randomUUID();
+    const teamId = randomUUID();
+    const configId = randomUUID();
     let graph: AstGraphRepository;
     let repositories: RepositoryService;
     const state = () =>
@@ -127,9 +130,17 @@ function node(name: string): GraphNodeJson {
         repositories = new RepositoryService(
             new RepositoryRepository(db.getRepository(RepositoryModel)),
         );
+        // The team's REPOSITORIES row the record belongs to.
+        await db.query(
+            `CREATE TABLE integration_configs (uuid uuid PRIMARY KEY, team_id uuid, integration_id uuid, "configKey" text)`,
+        );
+        await db.query(
+            `INSERT INTO integration_configs (uuid, team_id, integration_id, "configKey") VALUES ($1, $2, $3, 'repositories')`,
+            [configId, teamId, randomUUID()],
+        );
         await db.getRepository(RepositoryModel).insert({
             uuid: repoId,
-            integrationConfigId: randomUUID(),
+            integrationConfigId: configId,
             externalId: '1',
             name: 'repo',
             fullName: 'org/repo',
@@ -229,7 +240,7 @@ function node(name: string): GraphNodeJson {
                 platform: PlatformType.GITHUB,
                 baseBranch: 'main',
                 newSha,
-                organizationAndTeamData: { organizationId: 'org' },
+                organizationAndTeamData: { organizationId: 'org', teamId },
             });
         // The real indexer publishes the build, then the real processor
         // decides on the catch-up against the build's checkout.
@@ -290,6 +301,7 @@ function node(name: string): GraphNodeJson {
                         { filename: 'src/a.ts' },
                     ],
                 } as never,
+                { findMany: async () => ({ data: [] }) } as never,
             );
             const unused = {} as never;
             processor = new AstGraphBuildJobProcessor(
