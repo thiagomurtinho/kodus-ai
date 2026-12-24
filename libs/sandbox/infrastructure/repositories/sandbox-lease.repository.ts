@@ -110,7 +110,7 @@ export class SandboxLeaseRepository {
                 $set: consumer ? { consumer } : {},
                 $inc: { leaseCount: 1 },
             },
-            { upsert: true, new: true },
+            { upsert: true, returnDocument: 'after' },
         );
 
         // A graph checkout belongs to a single job. A delivery rejoining a crashed
@@ -141,7 +141,7 @@ export class SandboxLeaseRepository {
                     expiresAt: { $lt: target },
                 },
                 { $set: { expiresAt: target } },
-                { new: true },
+                { returnDocument: 'after' },
             );
             if (extended) return extended;
         }
@@ -168,7 +168,7 @@ export class SandboxLeaseRepository {
                 ? { _id: prKey }
                 : { _id: prKey, sandboxId },
             { $inc: { leaseCount: -1 } },
-            { new: true },
+            { returnDocument: 'after' },
         );
     }
 
@@ -182,6 +182,8 @@ export class SandboxLeaseRepository {
         sandboxId: string,
         baseBranch?: string,
         privilegesDropped?: boolean,
+        checkoutSha?: string,
+        diffDigest?: string,
     ): Promise<void> {
         await this.leaseModel.updateOne(
             { _id: prKey, state: 'CREATING' },
@@ -191,6 +193,8 @@ export class SandboxLeaseRepository {
                     sandboxId,
                     ...(baseBranch ? { baseBranch } : {}),
                     privilegesDropped: privilegesDropped === true,
+                    ...(checkoutSha ? { checkoutSha } : {}),
+                    ...(diffDigest ? { diffDigest } : {}),
                 },
             },
         );
@@ -488,7 +492,7 @@ export class SandboxLeaseRepository {
                     },
                     $inc: { cleanupAttempts: 1 },
                 },
-                { new: true },
+                { returnDocument: 'after' },
             )
             .exec();
     }

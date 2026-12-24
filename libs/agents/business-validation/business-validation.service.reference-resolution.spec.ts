@@ -1,6 +1,7 @@
 import type { TaskReference } from './business-validation.types';
 import { BusinessValidationService } from './business-validation.service';
 import { resolveBusinessLogicSettings } from './settings';
+import { GitIssuesTracker } from './trackers/git-issues.tracker';
 import { buildTaskTrackers } from './trackers/tracker-catalog';
 
 jest.mock('./trackers/tracker-catalog', () => {
@@ -96,7 +97,7 @@ function links(
     };
 }
 
-function setup(trackers: unknown[]) {
+function setup(trackers: unknown[], integrationConfigService?: unknown) {
     // Not `...Once`: a run that never builds trackers (no reference, no link)
     // would leave its answer queued for the next test.
     (buildTaskTrackers as jest.Mock).mockReturnValue(trackers);
@@ -105,6 +106,11 @@ function setup(trackers: unknown[]) {
         {} as any,
         { findByKey: async () => undefined } as any,
         {} as any,
+        undefined,
+        undefined,
+        undefined,
+        undefined,
+        integrationConfigService as any,
     );
     jest.spyOn(service as any, 'lazyJudge').mockReturnValue(async () => ({
         translate: async (message: string) => message,
@@ -459,6 +465,83 @@ describe('Business Logic reference resolution: several native links and key bran
     });
 });
 
+describe('Business Logic reference resolution: a native link to another repository', () => {
+    /** The real Git Issues tracker, over a host that has every issue asked for. */
+    function hosted() {
+        const call = jest.fn(
+            async (_tool: string, args: { issueNumber: number }) => ({
+                success: true,
+                data: {
+                    number: args.issueNumber,
+                    title: 'Shared profile contract',
+                    body: 'What the work is, in a sentence.',
+                },
+            }),
+        );
+        return {
+            call,
+            tracker: new GitIssuesTracker({
+                call,
+                called: [],
+                close: async () => undefined,
+            } as any),
+        };
+    }
+
+    /** The workspace selected org/repo and org/shared on one Git connection. */
+    const selection = {
+        findAllOfTeamByConfigKey: async () => [
+            {
+                integration: { uuid: 'connection-1' },
+                configValue: [
+                    { id: 'repo-1', name: 'repo', full_name: 'org/repo' },
+                    { id: 'repo-2', name: 'shared', full_name: 'org/shared' },
+                ],
+            },
+        ],
+    };
+
+    const linkedTo = (name: string) =>
+        request(
+            {
+                title: 'Add the profile',
+                body: 'Adds the page.',
+                headRef: 'feature/x',
+            },
+            {
+                pullRequestLinks: links([
+                    { number: 5, repository: { owner: 'org', name } },
+                ]),
+            },
+        );
+
+    it('reads it when the workspace selected that repository, though the PR text names none', async () => {
+        const { call, tracker } = hosted();
+        const found = await resolved(
+            setup([tracker], selection),
+            linkedTo('shared'),
+        );
+        expect(found).toEqual({ kind: 'found', ids: ['org/shared#5'] });
+        expect(call).toHaveBeenCalledWith(
+            'KODUS_GET_ISSUE',
+            expect.objectContaining({
+                repository: { owner: 'org', name: 'shared' },
+                issueNumber: 5,
+            }),
+        );
+    });
+
+    it('never asks the host for it when the workspace did not select that repository', async () => {
+        const { call, tracker } = hosted();
+        const found = await resolved(
+            setup([tracker], selection),
+            linkedTo('private'),
+        );
+        expect(found.kind).not.toBe('found');
+        expect(call).not.toHaveBeenCalled();
+    });
+});
+
 describe('Business Logic reference resolution: title, branch and body mentions', () => {
     it('judges the key the branch carries before one the description only mentions', async () => {
         const { tracker } = gitIssues(titles);
@@ -551,7 +634,7 @@ describe('Business Logic reference resolution: ambiguity never hides a failure',
         expect(decide.mock.calls[0][2]).toMatchObject({
             kind: 'tracker_unavailable',
         });
-        expect(decide.mock.calls[0][2].candidates).toBeUndefined();
+        expect(decide.mock.calls[0][2]).not.toHaveProperty('candidates');
         expect(notify).toHaveBeenCalledTimes(1);
     });
 

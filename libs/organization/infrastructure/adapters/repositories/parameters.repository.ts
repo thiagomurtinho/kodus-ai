@@ -28,9 +28,33 @@ export class ParametersRepository implements IParametersRepository {
         private readonly parametersRepository: Repository<ParametersModel>,
     ) {}
 
+    /**
+     * The team is this table's only tenant key, and a where value that is
+     * null or undefined is dropped from the statement. So a filter that names
+     * the team without saying which one would read every team's rows: it
+     * matches none instead.
+     */
+    private namesNoTeam(filter?: Partial<IParameters<ParametersKey>>): boolean {
+        if (!filter || !Object.hasOwn(filter, 'team')) return false;
+
+        const conditions = Object.values(
+            createNestedConditions('team', filter.team),
+        );
+
+        return (
+            conditions.length === 0 ||
+            conditions.some(
+                (value) =>
+                    value === undefined || value === null || value === '',
+            )
+        );
+    }
+
     async find<K extends ParametersKey>(
         filter?: Partial<IParameters<K>>,
     ): Promise<ParametersEntity<K>[]> {
+        if (this.namesNoTeam(filter)) return [];
+
         const { team, ...otherFilterAttributes } = filter || {};
 
         const teamCondition = createNestedConditions('team', team);
@@ -40,7 +64,9 @@ export class ParametersRepository implements IParametersRepository {
                 ...otherFilterAttributes,
                 ...teamCondition,
             },
-            relations: ['team'],
+            relations: {
+                team: true,
+            },
         };
 
         const integrationConfigModel =
@@ -55,6 +81,8 @@ export class ParametersRepository implements IParametersRepository {
     async findOne<K extends ParametersKey>(
         filter?: Partial<IParameters<K>>,
     ): Promise<ParametersEntity<K>> {
+        if (this.namesNoTeam(filter)) return undefined;
+
         const { team, ...otherFilterAttributes } = filter || {};
 
         const teamCondition = createNestedConditions('team', team);
@@ -64,7 +92,9 @@ export class ParametersRepository implements IParametersRepository {
                 ...otherFilterAttributes,
                 ...teamCondition,
             },
-            relations: ['team'],
+            relations: {
+                team: true,
+            },
             order: {
                 createdAt: 'DESC',
             },
@@ -162,6 +192,8 @@ export class ParametersRepository implements IParametersRepository {
         filter: Partial<IParameters<K>>,
         data: Partial<IParameters<K>>,
     ): Promise<ParametersEntity<K>> {
+        if (this.namesNoTeam(filter)) return undefined;
+
         const queryBuilder: UpdateQueryBuilder<ParametersModel> =
             this.parametersRepository
                 .createQueryBuilder('parameters')
@@ -354,7 +386,9 @@ export class ParametersRepository implements IParametersRepository {
                 configKey,
                 active: true,
             } as FindOneOptions<ParametersModel>['where'],
-            relations: ['team'],
+            relations: {
+                team: true,
+            },
         });
 
         return active
