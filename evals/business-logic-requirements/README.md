@@ -37,3 +37,8 @@ written (a criteria list, prose, Portuguese, a sub-task with its parent, a thin
 ticket). Every case that does all of a requirement has a twin that leaves it
 out (`<id>-…`, "control for"), so a stage that calls everything done, or
 everything a gap, fails one of the two numbers. The domains are invented.
+
+## Historical corpus
+
+[corpus/](corpus/README.md) freezes published verdicts on real PRs, proposed
+labels, seeded controls and the blind holdout slots. `run.js` does not read it.

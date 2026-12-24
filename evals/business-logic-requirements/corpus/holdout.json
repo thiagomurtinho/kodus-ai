@@ -1,0 +1,104 @@
+{
+    "frozenAt": "2026-12-23",
+    "status": "pending",
+    "target": 10,
+    "rules": [
+        "Real PRs reviewed by Business Logic, created after 2026-12-23, never used to tune a prompt, rule or configuration.",
+        "No PR listed in historical/ (calibration seeds or the 62-PR sample) is eligible.",
+        "Labelled by a person or an independent model that never saw the variant under test.",
+        "Each filled slot pins repo, PR, head SHA, qa.md sha256, labels sha256; filling happens before the first variant B run.",
+        "A filled slot is never edited; a mistake voids the slot and is recorded."
+    ],
+    "slots": [
+        {
+            "id": "holdout-01",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-02",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-03",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-04",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-05",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-06",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-07",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-08",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-09",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        },
+        {
+            "id": "holdout-10",
+            "status": "pending",
+            "repo": null,
+            "pr": null,
+            "headSha": null,
+            "qaSha256": null,
+            "labelsSha256": null
+        }
+    ]
+}

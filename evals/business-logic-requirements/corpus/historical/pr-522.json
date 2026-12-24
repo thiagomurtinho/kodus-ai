@@ -1,0 +1,202 @@
+{
+    "id": "shape-up-os-pr-522",
+    "repo": "vat-of-acid/shape-up-os",
+    "pr": 522,
+    "work": 520,
+    "set": "calibration (seen; never holdout)",
+    "provenance": {
+        "headSha": "0d03d2a563d0d307af63c65691cdf9dbc296d8ae",
+        "baseSha": "2b3117c490079bc747d8081c626bedfa19ed50c3",
+        "mergeCommit": "76bc265d4a4876549e468b61411df34c503a41f3",
+        "createdAt": "2026-12-16T20:58:08Z",
+        "mergedAt": "2026-12-16T23:14:19Z",
+        "changedFiles": 2,
+        "ciConclusionsAtFetch": {
+            "CANCELLED": 11,
+            "SKIPPED": 24,
+            "SUCCESS": 25,
+            "FAILURE": 2
+        },
+        "ciAtReportTime": "unknown",
+        "artifacts": [
+            {
+                "name": "product.md",
+                "artifactId": 489589,
+                "currentSha256": "6183aa80d9880e7f39f4550537ddf654d147f114e7da7252853f44839232bdb1",
+                "currentUpdatedAt": "2026-12-16T20:38:20Z",
+                "atReportTime": "unknown"
+            },
+            {
+                "name": "engineering.md",
+                "artifactId": 489594,
+                "currentSha256": "8fff5ebcc4dee80b21fc0b9bef863b43647430743ab97ddd7f219574f3a2e31c",
+                "currentUpdatedAt": "2026-12-16T20:38:29Z",
+                "atReportTime": "unknown"
+            },
+            {
+                "name": "qa.md",
+                "artifactId": 489600,
+                "currentSha256": "e2937469ef1022485f1ca8302c354ec06649ed927b623a3ecabe95e40e493e7e",
+                "currentUpdatedAt": "2026-12-16T20:38:30Z",
+                "atReportTime": {
+                    "version": 2,
+                    "recoverable": true,
+                    "note": "Artifact updated_at precedes the report and its hash equals the one in the Work body.",
+                    "sha256": "e2937469ef1022485f1ca8302c354ec06649ed927b623a3ecabe95e40e493e7e"
+                }
+            }
+        ]
+    },
+    "baselineA": {
+        "source": "published Business Logic comment; not re-executed",
+        "commentId": 7788789896,
+        "createdAt": "2026-12-16T23:09:44Z",
+        "lastEditedAt": "2026-12-16T23:10:00Z",
+        "bodySha256": "bbe9be0767f12d52fdafbb5fd0a5a181c04045c20b650cff8a93ac00ba87329b",
+        "editCount": 2,
+        "evaluatedHeadSha": "0d03d2a563d0d307af63c65691cdf9dbc296d8ae",
+        "model": "unknown",
+        "promptVersion": "unknown",
+        "kodusCommit": "unknown",
+        "tokens": "unknown",
+        "requestedAt": "2026-12-16T23:08:39Z",
+        "publishedAt": "2026-12-16T23:10:00Z",
+        "requestToPublishSeconds": 81
+    },
+    "dispositions": {
+        "commentIds": [
+            7788844809
+        ],
+        "laterDecisionCommentIds": [],
+        "inlineReviewCommentCount": 0
+    },
+    "replay": {
+        "status": "not run",
+        "reason": "D10 not authorized"
+    },
+    "rows": [
+        {
+            "id": "pr522-r01",
+            "botId": "AC01",
+            "kind": "metadata",
+            "qaCriterion": null,
+            "phase": "not_applicable",
+            "baselineA": "met",
+            "expected": null,
+            "outcome": "spurious_row",
+            "errorCause": "extraction_error",
+            "rationale": "Contract header metadata emitted as a requirement. It is not an acceptance criterion.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r02",
+            "botId": "AC02",
+            "kind": "metadata",
+            "qaCriterion": null,
+            "phase": "not_applicable",
+            "baselineA": "missing",
+            "expected": null,
+            "outcome": "false_red",
+            "errorCause": "extraction_error",
+            "rationale": "Contract header metadata reported as a gap. It is not an acceptance criterion, and the link or fact lives outside the diff.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r03",
+            "botId": "AC03",
+            "kind": "metadata",
+            "qaCriterion": null,
+            "phase": "not_applicable",
+            "baselineA": "check_manually",
+            "expected": null,
+            "outcome": "spurious_row",
+            "errorCause": "extraction_error",
+            "rationale": "Contract header metadata emitted as a requirement to check by hand. It is not an acceptance criterion.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r04",
+            "botId": "AC04",
+            "kind": "metadata",
+            "qaCriterion": null,
+            "phase": "not_applicable",
+            "baselineA": "check_manually",
+            "expected": null,
+            "outcome": "spurious_row",
+            "errorCause": "extraction_error",
+            "rationale": "Contract header metadata emitted as a requirement to check by hand. It is not an acceptance criterion.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r05",
+            "botId": "AC05",
+            "kind": "acceptance_criterion",
+            "qaCriterion": "AC1",
+            "phase": "PRE_MERGE",
+            "baselineA": "met",
+            "expected": [
+                "met"
+            ],
+            "outcome": "correct_met",
+            "errorCause": null,
+            "rationale": "Pre-merge criterion; the published verdict calls it met and the recorded disposition does not dispute it. The diff was not re-adjudicated.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r06",
+            "botId": "AC06",
+            "kind": "acceptance_criterion",
+            "qaCriterion": "AC2",
+            "phase": "PRE_MERGE",
+            "baselineA": "met",
+            "expected": [
+                "met"
+            ],
+            "outcome": "correct_met",
+            "errorCause": null,
+            "rationale": "Pre-merge criterion; the published verdict calls it met and the recorded disposition does not dispute it. The diff was not re-adjudicated.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r07",
+            "botId": "AC07",
+            "kind": "acceptance_criterion",
+            "qaCriterion": "AC3",
+            "phase": "POST_MERGE",
+            "baselineA": "missing",
+            "expected": [
+                "check_manually"
+            ],
+            "outcome": "false_red",
+            "errorCause": "phase_evidence_error",
+            "rationale": "Criterion marked post-merge in the qa.md: its evidence cannot exist in the reviewed diff. Not due at this head; it stays pending for acceptance.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r08",
+            "botId": "Description",
+            "kind": "extracted_non_criterion",
+            "qaCriterion": null,
+            "phase": "not_applicable",
+            "baselineA": "met",
+            "expected": null,
+            "outcome": "spurious_row",
+            "errorCause": "extraction_error",
+            "rationale": "A scope limit from the task description emitted as a requirement.",
+            "reviewStatus": "proposed, pending independent review"
+        },
+        {
+            "id": "pr522-r09",
+            "botId": "Description",
+            "kind": "extracted_non_criterion",
+            "qaCriterion": null,
+            "phase": "not_applicable",
+            "baselineA": "check_manually",
+            "expected": null,
+            "outcome": "spurious_row",
+            "errorCause": "extraction_error",
+            "rationale": "The intended outcome from the task description emitted as a second copy of the post-merge criterion.",
+            "reviewStatus": "proposed, pending independent review"
+        }
+    ]
+}
