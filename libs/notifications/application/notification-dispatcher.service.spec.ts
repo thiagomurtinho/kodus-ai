@@ -2,6 +2,7 @@ import { STATUS } from '@libs/core/infrastructure/config/types/database/status.t
 import { MetricsCollectorService } from '@libs/core/infrastructure/metrics/metrics-collector.service';
 import { Role } from '@libs/identity/domain/permissions/enums/permissions.enum';
 import { IUsersService } from '@libs/identity/domain/user/contracts/user.service.contract';
+import { ConnectionAccessService } from '@libs/identity/infrastructure/adapters/services/permissions/connection-access.service';
 
 import { NotificationEvent } from '../domain/catalog/events';
 import {
@@ -87,6 +88,14 @@ const makeDispatcher = () => {
         usersService as unknown as IUsersService,
         sseService,
         metricsCollector as unknown as MetricsCollectorService,
+        // A lookup that fails: readersOf falls back to owners, which is what
+        // these specs exercised when the service was left out. Specs about
+        // read scopes build their own (restrictionsBy below).
+        {
+            restrictionsFor: jest
+                .fn()
+                .mockRejectedValue(new Error('no read scope in this spec')),
+        } as unknown as ConnectionAccessService,
     );
 
     return {
@@ -731,6 +740,66 @@ describe('NotificationDispatcherService', () => {
             expect(t.emailAdapter.deliver.mock.calls[0][0].userEmail).toBe(
                 'author@a.com',
             );
+        });
+    });
+
+    describe('directed recipients and explicitly disabled channels', () => {
+        const NO_LICENSE = NotificationEvent.REVIEW_SKIPPED_NO_LICENSE;
+        const owner = {
+            uuid: 'owner-1',
+            email: 'o@a.com',
+            role: 'owner',
+        };
+
+        const dispatchNoLicense = (t: ReturnType<typeof makeDispatcher>) =>
+            t.dispatcher.dispatch(
+                baseMessage({
+                    event: NO_LICENSE,
+                    payload: {
+                        prUrl: 'https://github.com/acme/api/pull/1',
+                        repoName: 'acme/api',
+                    },
+                    recipients: [{ kind: 'user', userId: 'owner-1' }],
+                }),
+            );
+
+        it('skips channels disabled on the "*" rule for the event', async () => {
+            const t = makeDispatcher();
+            t.usersService.find.mockResolvedValue([owner] as any);
+            t.routingRuleRepo.findByOrganization.mockResolvedValueOnce([
+                {
+                    event: NO_LICENSE,
+                    role: '*',
+                    channels: { email: false, in_app: false },
+                } as any,
+            ]);
+
+            await dispatchNoLicense(t);
+
+            expect(t.emailAdapter.deliver).not.toHaveBeenCalled();
+            expect(t.inAppAdapter.deliver).not.toHaveBeenCalled();
+        });
+
+        it('lets the (event, role) rule win over the "*" rule', async () => {
+            const t = makeDispatcher();
+            t.usersService.find.mockResolvedValue([owner] as any);
+            t.routingRuleRepo.findByOrganization.mockResolvedValueOnce([
+                {
+                    event: NO_LICENSE,
+                    role: '*',
+                    channels: { email: true, in_app: true },
+                } as any,
+                {
+                    event: NO_LICENSE,
+                    role: 'owner',
+                    channels: { email: false, in_app: true },
+                } as any,
+            ]);
+
+            await dispatchNoLicense(t);
+
+            expect(t.emailAdapter.deliver).not.toHaveBeenCalled();
+            expect(t.inAppAdapter.deliver).toHaveBeenCalledTimes(1);
         });
     });
 
