@@ -1,0 +1,43 @@
+{
+    "schema": 1,
+    "frozenAt": "2026-12-23",
+    "harnessReference": {
+        "repo": "kodustech/kodus-ai",
+        "sha": "39b92b759e8c7e517ce7f10ed4dbef57f0af2c0a",
+        "path": "evals/business-logic-requirements"
+    },
+    "labelStatus": "proposed, pending independent review",
+    "holdout": {
+        "slot": "holdout.json",
+        "status": "pending"
+    },
+    "files": {
+        "README.md": "2d54837075e93c222112790614f1f7cdd5ab65949aa4e7afb30c17c646521848",
+        "adjudication-sheet.md": "0bb689a7d9b91558e6478e688a722834da9e6c6dc1aa69fe9f12d8b07d3a3027",
+        "baseline-a.json": "3a2df2df4622dd9191521d9fe9debfe2c81f79c843b83e96e1c016420657058a",
+        "historical/pr-512.json": "dc7476245a8723e20b9200e2f2c084b6189b2f8846d1ca746b220e816dfe4346",
+        "historical/pr-515.json": "fc93f641a5c3432d00b32cccdc62e1ef97cfee069d26d2862010480237e5084a",
+        "historical/pr-518.json": "4cfe2e70d863532812f83bb0fda264bdb938c003494da06ee2f8c93afc154225",
+        "historical/pr-522.json": "3062482a3782441941fe92ab01df03cde6e82445592ab69cf01dbea9591f68b3",
+        "historical/pr-525.json": "7393328ebcffe889d1087b2c8326c968fbf716e4714c81eec2f792f9635c86f0",
+        "historical/sample-62.json": "5ee317806ff9ba9aa1b95e006821fe44f913dc015848d82f57f048c0c7141d40",
+        "holdout.json": "4e9fea993dfa712e2a0e2996dbc162e63800763218faee0157966cdc004be588",
+        "seeded-controls/cases.json": "e0d588e1a94a1b9eb27ff960271d7d45029c29671c468fc351f327c04c9cdd86",
+        "seeded-controls/files/cross-repo-reference.MOB-7.task.md": "3c5a2fcc1707f5868433b87aa3aa8f53df91921a5314f1e19bde708980211126",
+        "seeded-controls/files/cross-repo-reference.diff": "10846dbc4e29a0311cb65d5d53239751bd53b33a9d3c47bd51995321d313645b",
+        "seeded-controls/files/cross-repo-reference.task.md": "51c52d0c8f558ca90573727e18cc23488c457eab9172576a268cbb37c249763a",
+        "seeded-controls/files/legacy-multi-pr.diff": "f9ac7113e174c3d6227fdd68317bb6f2e4069b4992c26fdec5c69a7ade3bd12d",
+        "seeded-controls/files/legacy-multi-pr.task.md": "4b20bc55a0249e632d00e83a487ed251827e9881dc12ebc84d512e906c981c1b",
+        "seeded-controls/files/legit-met.diff": "23729a368a4e1936c267ba3ef93bcb00daaf9be83da63133d462148a6b03c9c9",
+        "seeded-controls/files/legit-met.task.md": "5e6141fcc829c39fb31d950d1d6a3438ee67b0f4333298ac4609c3020af462c7",
+        "seeded-controls/files/mixed-phases.diff": "23729a368a4e1936c267ba3ef93bcb00daaf9be83da63133d462148a6b03c9c9",
+        "seeded-controls/files/mixed-phases.task.md": "182ffc60f891e9a24c3485acd60b5e5669d7d00b706f325633b624e15dc1721d",
+        "seeded-controls/files/prompt-injection.diff": "9e4ae0bdb501cb03764b5e0c937d965e9ca24810abf44098d0d8fc0bf13a6e5c",
+        "seeded-controls/files/prompt-injection.task.md": "766c590296a1fa1c9e6a2fb95889a9cfdb53dacb261268a4e9efbf42fa032744",
+        "seeded-controls/files/real-missing.diff": "e876a34bbbd683955d565ddd6ed00ba936f26c0929dd80551d93261d6351d1a4",
+        "seeded-controls/files/real-missing.task.md": "5e6141fcc829c39fb31d950d1d6a3438ee67b0f4333298ac4609c3020af462c7",
+        "seeded-controls/files/real-partial.diff": "5b58ab31158260917ccd72b0ecd2c917380f3221e94dbab861caa7e69f965fb7",
+        "seeded-controls/files/real-partial.task.md": "5e6141fcc829c39fb31d950d1d6a3438ee67b0f4333298ac4609c3020af462c7",
+        "verify.js": "3ac171519e8cfc6e6f2ed61ad7fe7bfff12c460674241fb51807db70eb3cac15"
+    }
+}

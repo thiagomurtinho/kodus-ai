@@ -1,0 +1,6 @@
+diff --git a/docs/renewals.md b/docs/renewals.md
+new file mode 100644
+--- /dev/null
++++ b/docs/renewals.md
+@@ -0,0 +1,1 @@
++A loan can be renewed two times.

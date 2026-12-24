@@ -1,0 +1,73 @@
+{
+    "variant": "A",
+    "source": "published Business Logic comments on the five seed PRs; not re-executed",
+    "labelStatus": "proposed, pending independent review",
+    "rows": 55,
+    "rowsWithUnknownLabel": 2,
+    "gapPrecision": {
+        "numerator": 1,
+        "denominator": 17,
+        "value": 0.0588
+    },
+    "gapRecall": {
+        "numerator": 1,
+        "denominator": 2,
+        "value": 0.5
+    },
+    "metCriteriaNotCalledAGap": {
+        "numerator": 13,
+        "denominator": 14,
+        "value": 0.9286
+    },
+    "criterionCoverage": {
+        "numerator": 30,
+        "denominator": 30,
+        "value": 1,
+        "caveat": "Criteria listed against the AC ids of each qa.md; for PR 515 the version read at report time is unknown."
+    },
+    "abstention": {
+        "numerator": 10,
+        "denominator": 55,
+        "value": 0.1818
+    },
+    "outcomes": {
+        "spurious_row": 20,
+        "correct_met": 13,
+        "true_gap": 1,
+        "false_red": 16,
+        "unknown": 2,
+        "correct_abstain": 2,
+        "abstained_on_gap": 1
+    },
+    "errorCauses": {
+        "extraction_error": 25,
+        "phase_evidence_error": 12
+    },
+    "stability": {
+        "status": "not measured",
+        "reason": "no repeated run on identical inputs; D10 not authorized"
+    },
+    "latency": {
+        "what": "wall clock from the request comment to the published report, queue included; not model latency",
+        "seconds": {
+            "512": 133,
+            "515": 115,
+            "518": 95,
+            "522": 81,
+            "525": 145
+        }
+    },
+    "tokens": "unknown",
+    "cost": "unknown",
+    "model": "unknown",
+    "notRun": {
+        "variants": [
+            "B",
+            "C",
+            "D"
+        ],
+        "seededControls": true,
+        "holdout": true,
+        "reason": "D10 not authorized"
+    }
+}

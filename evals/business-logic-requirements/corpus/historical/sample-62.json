@@ -1,0 +1,1014 @@
+{
+    "description": "Every Business Logic report published before the Work #15 contract (cutoff 2026-12-04T20:54:22Z) in the two repositories the Pitch audit scanned. Pointers and hashes only; no report text.",
+    "cutoff": "2026-12-04T20:54:22Z",
+    "reports": 64,
+    "pullRequests": 62,
+    "notCollected": [
+        "linked issue",
+        "artifact versions and hashes",
+        "CI at report time",
+        "run and model metadata"
+    ],
+    "notes": [
+        "Matches the Pitch audit counts: 64 reports, 62 distinct PRs, 31 per repository.",
+        "The audit counted 960 visible and compact verdict rows; the table rows parsed here are fewer. The difference is not reconciled.",
+        "currentHeadSha is the PR head at fetch time, not necessarily the head the report evaluated."
+    ],
+    "items": [
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 1,
+            "commentId": 7334468033,
+            "createdAt": "2026-12-02T04:00:55Z",
+            "updatedAt": "2026-12-02T04:00:55Z",
+            "currentBodySha256": "4806159d0d8a229eb7fe0c3696aa542f8299c0eee60a557f098ba598e63fbd30",
+            "rowsParsedFromCurrentBody": {
+                "MET": 7,
+                "PARTIAL": 11,
+                "MISSING": 11
+            },
+            "currentHeadSha": "2c5fb05321c948a61c89679271812e1a95d427a4",
+            "baseSha": "16e1d177170a68564af3da8a18d0d0bcfe4bb114",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 2,
+            "commentId": 7333848739,
+            "createdAt": "2026-12-02T03:24:24Z",
+            "updatedAt": "2026-12-02T03:24:24Z",
+            "currentBodySha256": "7434f3792311936bf496947912c648962dbe007f3a3824bc507cb29720be3be6",
+            "rowsParsedFromCurrentBody": {
+                "MET": 4,
+                "CHECK MANUALLY": 1,
+                "PARTIAL": 4
+            },
+            "currentHeadSha": "dcaf090d07d973f8b4fe8b5fb34a2c7b72452658",
+            "baseSha": "81f6cf997d988ac4c95976c7d859f0a333afec29",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 3,
+            "commentId": 7333923096,
+            "createdAt": "2026-12-02T03:28:52Z",
+            "updatedAt": "2026-12-02T03:28:52Z",
+            "currentBodySha256": "91e3f45036c34e237932614289eaa44681033808b04f2b4994a4ddef85038646",
+            "rowsParsedFromCurrentBody": {
+                "MET": 8,
+                "PARTIAL": 2
+            },
+            "currentHeadSha": "cb10b524def1dc4987c3c9373813cc80ef3f63ef",
+            "baseSha": "81f6cf997d988ac4c95976c7d859f0a333afec29",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 4,
+            "commentId": 7333849422,
+            "createdAt": "2026-12-02T03:24:52Z",
+            "updatedAt": "2026-12-02T03:24:52Z",
+            "currentBodySha256": "2f0ee1b430d120797372d2e328d83afa7335fb62045f02e30a9117be3965bb69",
+            "rowsParsedFromCurrentBody": {
+                "MET": 2,
+                "MISSING": 3,
+                "PARTIAL": 7
+            },
+            "currentHeadSha": "ef20d1c1de4dbd31fc1be2da4557200f2e70e565",
+            "baseSha": "a0a23a9aeaf4efc828f16043fe9611ece59fb6de",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 5,
+            "commentId": 7334446824,
+            "createdAt": "2026-12-02T03:59:40Z",
+            "updatedAt": "2026-12-02T03:59:40Z",
+            "currentBodySha256": "26da4b76b2f65f370d72543bc4ae5bcf39de3f89bc2232588731188902483c17",
+            "rowsParsedFromCurrentBody": {
+                "MET": 4,
+                "PARTIAL": 8,
+                "MISSING": 3
+            },
+            "currentHeadSha": "a8ed07d96cd75837b160e9e448d42aa3ba67ede6",
+            "baseSha": "81f6cf997d988ac4c95976c7d859f0a333afec29",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 6,
+            "commentId": 7334474100,
+            "createdAt": "2026-12-02T04:01:16Z",
+            "updatedAt": "2026-12-02T04:01:16Z",
+            "currentBodySha256": "224b619b38e5eb5144a70c3ac46f3ee591b3e63b969aabc798f4a733346e14f7",
+            "rowsParsedFromCurrentBody": {
+                "MET": 2,
+                "PARTIAL": 10,
+                "CHECK MANUALLY": 6,
+                "MISSING": 11
+            },
+            "currentHeadSha": "6d0f80c99274d2c95ae50641c475a9b3aaaac626",
+            "baseSha": "f2a31e52f3f1f40a5b42d94da018557a4495fd47",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 7,
+            "commentId": 7333904265,
+            "createdAt": "2026-12-02T03:27:46Z",
+            "updatedAt": "2026-12-02T03:27:46Z",
+            "currentBodySha256": "7a42c0721d910ba70e1c844bf5ffb1e1c2568f823c5682539b0d979756f04f8c",
+            "rowsParsedFromCurrentBody": {
+                "MET": 3,
+                "CHECK MANUALLY": 3,
+                "PARTIAL": 5,
+                "MISSING": 3
+            },
+            "currentHeadSha": "513e8054604b509ba625cba05a8ca7cd7f42f4bd",
+            "baseSha": "81f6cf997d988ac4c95976c7d859f0a333afec29",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 8,
+            "commentId": 7334473228,
+            "createdAt": "2026-12-02T04:01:13Z",
+            "updatedAt": "2026-12-02T04:01:13Z",
+            "currentBodySha256": "88ab49036583754266838068229c30f418e9f9c80fea5d5c12e4d0abc437f475",
+            "rowsParsedFromCurrentBody": {
+                "MET": 1,
+                "CHECK MANUALLY": 2,
+                "MISSING": 21,
+                "PARTIAL": 5
+            },
+            "currentHeadSha": "1b5a2cafc353c39c7d5b66ad61368adb9cdcac00",
+            "baseSha": "81f6cf997d988ac4c95976c7d859f0a333afec29",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 9,
+            "commentId": 7333820805,
+            "createdAt": "2026-12-02T03:22:31Z",
+            "updatedAt": "2026-12-02T12:27:09Z",
+            "currentBodySha256": "f1de97bd0478fc6bd0230cd4b0dd54fe4d1734b17a0d7fd8ee9bdb5bdf391cbe",
+            "rowsParsedFromCurrentBody": {
+                "MET": 6,
+                "CHECK MANUALLY": 10,
+                "PARTIAL": 7,
+                "MISSING": 6
+            },
+            "currentHeadSha": "e006da577f9887b1b45f85131c073d7f2c6b8144",
+            "baseSha": "103e9fa8a5dfb596bbb2215ee5271c2fc0bb0d43",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 10,
+            "commentId": 7334469726,
+            "createdAt": "2026-12-02T04:01:01Z",
+            "updatedAt": "2026-12-02T04:10:59Z",
+            "currentBodySha256": "d070e4cadda2759c3e50b4f2ba55c46ce1f65ad79473fd77f84febe157b06bb4",
+            "rowsParsedFromCurrentBody": {
+                "MET": 8,
+                "CHECK MANUALLY": 3,
+                "MISSING": 11,
+                "PARTIAL": 7
+            },
+            "currentHeadSha": "14afe8ec1c638abe5c00f2d13f4e58ec6c560513",
+            "baseSha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 11,
+            "commentId": 7334468902,
+            "createdAt": "2026-12-02T04:00:58Z",
+            "updatedAt": "2026-12-02T12:07:49Z",
+            "currentBodySha256": "30b52e6267f622ac0c322369067efe8f560907ffcc6bf31956cfe83a92faa93c",
+            "rowsParsedFromCurrentBody": {
+                "MET": 13,
+                "CHECK MANUALLY": 1,
+                "PARTIAL": 16,
+                "MISSING": 1
+            },
+            "currentHeadSha": "7420a6537dbc2f6c6eb82a11eec2dc529c0be4bc",
+            "baseSha": "503f033a01573afd0a3a2ba608f1b47f28930a7b",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 12,
+            "commentId": 7334451655,
+            "createdAt": "2026-12-02T03:59:58Z",
+            "updatedAt": "2026-12-02T04:10:58Z",
+            "currentBodySha256": "4459b5e4c0a3f58d16e3e4c9904f9f1a10dccc68f69c8769a05665c2fe7fc550",
+            "rowsParsedFromCurrentBody": {
+                "MET": 5,
+                "CHECK MANUALLY": 9,
+                "PARTIAL": 6,
+                "MISSING": 13
+            },
+            "currentHeadSha": "0dbe1857d5f803c05b2d41be36eca04f0b0da9d0",
+            "baseSha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 13,
+            "commentId": 7334466365,
+            "createdAt": "2026-12-02T04:00:49Z",
+            "updatedAt": "2026-12-02T04:00:49Z",
+            "currentBodySha256": "54fac833a5f3fc884f62d941a88e599ca63e263238e38245ff4ff94e86ec2ddf",
+            "rowsParsedFromCurrentBody": {
+                "MISSING": 25,
+                "CHECK MANUALLY": 3,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "78fb68144442849dd6d832a6e1845c520b615ff7",
+            "baseSha": "00afab1dc507d231ae1dc49d6f39bdced27295fe",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 14,
+            "commentId": 7334159123,
+            "createdAt": "2026-12-02T03:42:32Z",
+            "updatedAt": "2026-12-02T10:32:42Z",
+            "currentBodySha256": "c825a0feb73e95844a7dfbc49724197b84423156344871a94bed17bf0218e3aa",
+            "rowsParsedFromCurrentBody": {
+                "MET": 2,
+                "CHECK MANUALLY": 3,
+                "MISSING": 13,
+                "PARTIAL": 11
+            },
+            "currentHeadSha": "5ba2d5f239c3c25e86c85dba29ef73f26420bfdb",
+            "baseSha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 15,
+            "commentId": 7333949391,
+            "createdAt": "2026-12-02T03:30:24Z",
+            "updatedAt": "2026-12-02T03:30:52Z",
+            "currentBodySha256": "42702ca945b7e423f1ec92737eacc0e4467afb35176ea694177b8612333c4b8d",
+            "rowsParsedFromCurrentBody": {
+                "MET": 4,
+                "MISSING": 2,
+                "PARTIAL": 3,
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "c240398abe1fa973577e10ffe6f16bc9c07b88e7",
+            "baseSha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 16,
+            "commentId": 7334108061,
+            "createdAt": "2026-12-02T03:39:34Z",
+            "updatedAt": "2026-12-02T03:45:55Z",
+            "currentBodySha256": "aa90f437924ebf21239a8bb48f70bbc259fc80d25195f897031c6c0a1192d677",
+            "rowsParsedFromCurrentBody": {
+                "MET": 8,
+                "MISSING": 2,
+                "CHECK MANUALLY": 2
+            },
+            "currentHeadSha": "18b1daddda334275fcf63c6fd8ce85ee7d917d4e",
+            "baseSha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 17,
+            "commentId": 7334329882,
+            "createdAt": "2026-12-02T03:52:44Z",
+            "updatedAt": "2026-12-02T04:03:55Z",
+            "currentBodySha256": "e2783893dba6f443c11db198f352f317c33e07f5c67d125049b5c7cd2233d54c",
+            "rowsParsedFromCurrentBody": {
+                "MET": 4,
+                "CHECK MANUALLY": 7,
+                "PARTIAL": 3,
+                "MISSING": 17
+            },
+            "currentHeadSha": "74762229b78cee7f25b21eebeaffe3eaf9dd3bfd",
+            "baseSha": "c48ba61ce5a80cc63c9307a6b4d752dbaabdc123",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 18,
+            "commentId": 7345013349,
+            "createdAt": "2026-12-02T12:13:12Z",
+            "updatedAt": "2026-12-02T12:16:26Z",
+            "currentBodySha256": "769deaeaa85c9292c5bf7fb5b3e059999d3b3276f3a789ab332ece377803cbd1",
+            "rowsParsedFromCurrentBody": {
+                "MET": 1,
+                "PARTIAL": 2,
+                "MISSING": 26
+            },
+            "currentHeadSha": "3b289315101a6e3e1fc6f5aef4398f2ca009bf50",
+            "baseSha": "503f033a01573afd0a3a2ba608f1b47f28930a7b",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 19,
+            "commentId": 7349916653,
+            "createdAt": "2026-12-02T15:12:10Z",
+            "updatedAt": "2026-12-02T15:12:28Z",
+            "currentBodySha256": "7065ad5d6b1d4b7a321584af325513a18c261988fc8e264ba9baa48911ebefab",
+            "rowsParsedFromCurrentBody": {
+                "MET": 4,
+                "CHECK MANUALLY": 5,
+                "PARTIAL": 6,
+                "MISSING": 14
+            },
+            "currentHeadSha": "7cb76b557769aea01d57bf313638b48fbd6c4d51",
+            "baseSha": "1c7e61e2877fef5cde7c11ca8e48877c9585f66b",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 24,
+            "commentId": 7353980363,
+            "createdAt": "2026-12-02T18:07:50Z",
+            "updatedAt": "2026-12-02T18:18:46Z",
+            "currentBodySha256": "f112aaf6b9de7e8dfbd3b70e40eb967347f5e4ea9175634d8a19f0b3f0dbd42a",
+            "rowsParsedFromCurrentBody": {
+                "MET": 9,
+                "PARTIAL": 5,
+                "CHECK MANUALLY": 3
+            },
+            "currentHeadSha": "b481e4b1113c0c0eb46df215aeed34686a9c15d1",
+            "baseSha": "e4b0f920361e1207934f58e0c06c19f0e3b5dd88",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 25,
+            "commentId": 7362224941,
+            "createdAt": "2026-12-02T23:37:16Z",
+            "updatedAt": "2026-12-02T23:43:26Z",
+            "currentBodySha256": "e76564c83a95ea95eaaabc7838348969e45f0c7ddca938ed4ed48fab622907e4",
+            "rowsParsedFromCurrentBody": {
+                "MET": 11,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "b38cd871a080339ee9da06eca4c5939fb35540b6",
+            "baseSha": "ae8fcf55ec0c2bbbef5d874333ba6a954ed5c9f6",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 26,
+            "commentId": 7362705224,
+            "createdAt": "2026-12-03T00:01:27Z",
+            "updatedAt": "2026-12-03T02:22:42Z",
+            "currentBodySha256": "d0e9d9de731593ad0720ad535d655c5a6f578f024d5446f81be9fee49c909b11",
+            "rowsParsedFromCurrentBody": {
+                "MET": 11,
+                "CHECK MANUALLY": 2,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "804ee70caf418f1f40392c90c0ea95b8b72850c8",
+            "baseSha": "13545e3e34e70ecbe10e81e5cf2ffec94da13986",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 27,
+            "commentId": 7362866357,
+            "createdAt": "2026-12-03T00:09:44Z",
+            "updatedAt": "2026-12-03T00:31:33Z",
+            "currentBodySha256": "986d84f1c5238ab8d6d9b82412c2f17828376d1538f1279f7a22370d1ee260f6",
+            "rowsParsedFromCurrentBody": {},
+            "currentHeadSha": "235f12b6e01b7730f13ef0225e1d8e354fda79c4",
+            "baseSha": "da799b049560780755557259b647fb5220bef1f4",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 28,
+            "commentId": 7363069063,
+            "createdAt": "2026-12-03T00:20:01Z",
+            "updatedAt": "2026-12-03T01:19:02Z",
+            "currentBodySha256": "77e214a293e967c68c4c050c1d140d1bfc9d6820cb797fb52316dbfea3cd6469",
+            "rowsParsedFromCurrentBody": {
+                "MET": 9,
+                "CHECK MANUALLY": 2,
+                "PARTIAL": 8,
+                "MISSING": 7
+            },
+            "currentHeadSha": "5b761c8d0b85d3d6b4b4a4a41e0d4ab0c922230b",
+            "baseSha": "da799b049560780755557259b647fb5220bef1f4",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 31,
+            "commentId": 7383065830,
+            "createdAt": "2026-12-03T15:23:39Z",
+            "updatedAt": "2026-12-03T15:44:31Z",
+            "currentBodySha256": "437e18572d7b6691053943644354413351b56ba79f9d3179a9d15d4f8144f897",
+            "rowsParsedFromCurrentBody": {
+                "MET": 7,
+                "CHECK MANUALLY": 2,
+                "PARTIAL": 3,
+                "MISSING": 4
+            },
+            "currentHeadSha": "01e0edd6f6091d0a1350230e481ba6f6ba8020c5",
+            "baseSha": "cdc53b57e26d5f6ef52d9aa655526b09d2118dbe",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 32,
+            "commentId": 7381896546,
+            "createdAt": "2026-12-03T14:42:31Z",
+            "updatedAt": "2026-12-03T15:04:02Z",
+            "currentBodySha256": "b50bc8178362cf2f19d602653ba801caf6f5e6e904f12f823432463d679fd8cb",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 5
+            },
+            "currentHeadSha": "e6bed09a6f3f25c613cf90d77e7bcf3339251ce5",
+            "baseSha": "f0b972ec0fe3cb01c6fe7a67a812d2b0c83be32c",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 34,
+            "commentId": 7390722531,
+            "createdAt": "2026-12-03T20:06:12Z",
+            "updatedAt": "2026-12-03T20:43:27Z",
+            "currentBodySha256": "f2596ce1db60906fc63e6c349770708c07e9e75bcf4d77eee23b53fc56509f57",
+            "rowsParsedFromCurrentBody": {
+                "MET": 6,
+                "CHECK MANUALLY": 2,
+                "PARTIAL": 2,
+                "MISSING": 3
+            },
+            "currentHeadSha": "9792dc7965868be11034dabdc6d6808a65fe5d26",
+            "baseSha": "222c616304ebc56533326ca63fa308a9cf87ac4c",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 35,
+            "commentId": 7389321903,
+            "createdAt": "2026-12-03T19:12:43Z",
+            "updatedAt": "2026-12-03T19:16:52Z",
+            "currentBodySha256": "d65cfb4308e339d21ea783b3f2a2f8c85ca0ccb706bf82eb8cfd3dbc15fb3405",
+            "rowsParsedFromCurrentBody": {
+                "MET": 4,
+                "CHECK MANUALLY": 4,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "65b62149fa91e2c007ec9ab3dca06b8d87f5c232",
+            "baseSha": "e1f12cfe3c52f9f2ab3745d9d6d2bf806e8d9566",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 37,
+            "commentId": 7393988079,
+            "createdAt": "2026-12-03T22:16:45Z",
+            "updatedAt": "2026-12-03T22:19:16Z",
+            "currentBodySha256": "5b254d901f24a1e59ccd328a497986044182b9998fecde2ff9cd8fdf0d3b6520",
+            "rowsParsedFromCurrentBody": {
+                "MET": 8,
+                "CHECK MANUALLY": 3,
+                "MISSING": 1
+            },
+            "currentHeadSha": "f62334ccd1090ae7ceb0ab5d78fd9f2e2af27c40",
+            "baseSha": "e9ec35d2b9c8e8052a37b59148ac3ad0771739f9",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 38,
+            "commentId": 7410890935,
+            "createdAt": "2026-12-04T12:02:27Z",
+            "updatedAt": "2026-12-04T13:53:16Z",
+            "currentBodySha256": "951f854bc85032de58efe8fdaf4a29c83f6acb59d6333714dd168815ab0950eb",
+            "rowsParsedFromCurrentBody": {
+                "MET": 10,
+                "CHECK MANUALLY": 2,
+                "PARTIAL": 2
+            },
+            "currentHeadSha": "4d4f499c05332d1d6787b7248de588cf884214fd",
+            "baseSha": "983a0afb8f32736712874668c1cccb78ebdec561",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 40,
+            "commentId": 7414237952,
+            "createdAt": "2026-12-04T14:22:39Z",
+            "updatedAt": "2026-12-04T14:22:39Z",
+            "currentBodySha256": "e7a7ed7e25df4a2a62246d5c24c803d4ee34e611943533809aa2f91fe82743c3",
+            "rowsParsedFromCurrentBody": {
+                "MET": 8,
+                "CHECK MANUALLY": 1,
+                "MISSING": 1,
+                "PARTIAL": 2
+            },
+            "currentHeadSha": "047d7e24bc6df02bde4d4babf43e1a2e85cc01d6",
+            "baseSha": "82a6fcb9760968a20bef0e769f761e8e66f5acb8",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/gatedeck",
+            "pr": 40,
+            "commentId": 7414239257,
+            "createdAt": "2026-12-04T14:22:42Z",
+            "updatedAt": "2026-12-04T14:22:42Z",
+            "currentBodySha256": "17441c25dbadb2c2dec95d5f34ed64b3e573de094af458bc443b3b7cd90cfd6b",
+            "rowsParsedFromCurrentBody": {
+                "MET": 10,
+                "CHECK MANUALLY": 2,
+                "PARTIAL": 2
+            },
+            "currentHeadSha": "047d7e24bc6df02bde4d4babf43e1a2e85cc01d6",
+            "baseSha": "82a6fcb9760968a20bef0e769f761e8e66f5acb8",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 337,
+            "commentId": 7170236208,
+            "createdAt": "2026-11-25T17:57:24Z",
+            "updatedAt": "2026-11-25T17:57:24Z",
+            "currentBodySha256": "12ef3c20bf9ae0dc48f38cf52018c0e0e493d82b46e9f950532b5882576bfbb9",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 7
+            },
+            "currentHeadSha": "b0eded6164590809ebd9555e843c789ee03db470",
+            "baseSha": "b2a0a053fba319dd39ac803fea6e61b9e486fa1a",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 339,
+            "commentId": 7171391292,
+            "createdAt": "2026-11-25T18:46:55Z",
+            "updatedAt": "2026-11-25T19:18:37Z",
+            "currentBodySha256": "220cf73d1f1c829187e7359ea3aaaeac73171dbfa06fc2ddc024878357d7f4f0",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 6
+            },
+            "currentHeadSha": "710879a7e512d79d49917ef88dc549204c90f228",
+            "baseSha": "eb149cb5a5e011f023018244fd7948e26b175bdd",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 340,
+            "commentId": 7172862365,
+            "createdAt": "2026-11-25T19:51:42Z",
+            "updatedAt": "2026-11-25T19:51:42Z",
+            "currentBodySha256": "e4646b86f1e8fc89f7acbc9a166e7f7b5b6490ffdbcbf9c141f976ecc66dddd6",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 6
+            },
+            "currentHeadSha": "1b4f2a7a0ae5590e0b50ffc18991100e4370a3f2",
+            "baseSha": "621d3bc547a49f468f57264419a5537bc4ae0b8c",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 342,
+            "commentId": 7176008521,
+            "createdAt": "2026-11-25T22:09:28Z",
+            "updatedAt": "2026-11-25T22:09:28Z",
+            "currentBodySha256": "325a32bc5bedbd36e8860b20c04fab9e8201b981e594394f4c8705fdc9b5b3d8",
+            "rowsParsedFromCurrentBody": {},
+            "currentHeadSha": "e3268245e8ac5ea99ecce07ed4b8fdd9d67a0e80",
+            "baseSha": "a556e1aa6eb6e3941732314e7d3f39c39cea4756",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 343,
+            "commentId": 7175913947,
+            "createdAt": "2026-11-25T22:05:04Z",
+            "updatedAt": "2026-11-25T22:05:04Z",
+            "currentBodySha256": "9c591eaa86b4487a39f1fcea439d5af95b90a0880c36d185721c739567cc96ac",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "5e9da0cf6c25d094b907a795ba048de78b58b8c6",
+            "baseSha": "a556e1aa6eb6e3941732314e7d3f39c39cea4756",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 363,
+            "commentId": 7195102463,
+            "createdAt": "2026-11-26T14:38:08Z",
+            "updatedAt": "2026-11-26T14:55:54Z",
+            "currentBodySha256": "5e31b333d00ba21eebc6994a502000253a0826740342b5a19518d84243b0830d",
+            "rowsParsedFromCurrentBody": {},
+            "currentHeadSha": "3d700a17cce9e2a9c4008a4d7f2c39faef9c2b77",
+            "baseSha": "6c3224abac687e681718013fd866fd43bce682ee",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 366,
+            "commentId": 7198474585,
+            "createdAt": "2026-11-26T17:05:06Z",
+            "updatedAt": "2026-11-26T17:19:07Z",
+            "currentBodySha256": "ab4aa151f5d4991e2bdab540d6106e246bc513250dc46c58b00b6d62480a68f7",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "a6c83bd4194b410237d8319e999a21d322175567",
+            "baseSha": "01b0c996ba214b0f955249030941b2afbea612de",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 368,
+            "commentId": 7200683739,
+            "createdAt": "2026-11-26T18:38:06Z",
+            "updatedAt": "2026-11-26T19:09:12Z",
+            "currentBodySha256": "c8b70ef56fd860b6c86e428af958308f1295a02f820c01fe9a208695f891f914",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 4
+            },
+            "currentHeadSha": "8c9b1c9f16b179f256b472ffb282459128412fa8",
+            "baseSha": "d08851966c159bc20cea9e8fbd8b480e53357a5a",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 371,
+            "commentId": 7199876261,
+            "createdAt": "2026-11-26T17:56:48Z",
+            "updatedAt": "2026-11-26T18:16:23Z",
+            "currentBodySha256": "fa8fbfa2238d572fa2929386c3d38b63f298d21423e52b20fc1003383b3380da",
+            "rowsParsedFromCurrentBody": {},
+            "currentHeadSha": "758941502a7f43f2fa86904cdb21951bbad88d40",
+            "baseSha": "d08851966c159bc20cea9e8fbd8b480e53357a5a",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 372,
+            "commentId": 7201118568,
+            "createdAt": "2026-11-26T19:01:50Z",
+            "updatedAt": "2026-11-26T19:11:52Z",
+            "currentBodySha256": "178c79f070cb21e711a4c3b76bba3dc9c43d609c68edafdb20b2db5a1e2201f2",
+            "rowsParsedFromCurrentBody": {},
+            "currentHeadSha": "bd97da4925f7a007a7d849d87bf75ec3f0734b3c",
+            "baseSha": "d08851966c159bc20cea9e8fbd8b480e53357a5a",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 374,
+            "commentId": 7203083791,
+            "createdAt": "2026-11-26T20:47:54Z",
+            "updatedAt": "2026-11-26T21:13:27Z",
+            "currentBodySha256": "a0b6e48dc70e04220ffed0a2f4b2e8b632a5e810421157d7ad97dd319a881f50",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "3dea579ee8d93337c589667d579d0e108c49c0ba",
+            "baseSha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 414,
+            "commentId": 7319166249,
+            "createdAt": "2026-12-01T17:21:20Z",
+            "updatedAt": "2026-12-01T17:50:37Z",
+            "currentBodySha256": "0acb72cdc285cf6b2a7711f6f4a46e755f210a7507f6fa27d70fbe74ea27bffd",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "8c12c9a13829e0e38300f14bb00b6b91d0f10f5f",
+            "baseSha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 415,
+            "commentId": 7319027516,
+            "createdAt": "2026-12-01T17:16:08Z",
+            "updatedAt": "2026-12-01T18:56:28Z",
+            "currentBodySha256": "e7801df3b906d9512fad5d75b768b849c84483e5fbc8a36e9bf3435adf6ac03e",
+            "rowsParsedFromCurrentBody": {
+                "MET": 11,
+                "CHECK MANUALLY": 1,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "f2a99824170920f7988d098dc1e18fafe88c90af",
+            "baseSha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 417,
+            "commentId": 7321789044,
+            "createdAt": "2026-12-01T18:54:31Z",
+            "updatedAt": "2026-12-01T19:10:00Z",
+            "currentBodySha256": "ba63e766e8240943755baa40cc20fb8e2d00705e9867526868f25b973515c015",
+            "rowsParsedFromCurrentBody": {
+                "MET": 8,
+                "PARTIAL": 2
+            },
+            "currentHeadSha": "898be507a10860d4da02717fd2b1ac37a2bc4d9b",
+            "baseSha": "6ce23cdc6dbd8f4a5f814e2a6a7b136c0f736f88",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 419,
+            "commentId": 7325598594,
+            "createdAt": "2026-12-01T21:00:19Z",
+            "updatedAt": "2026-12-01T21:15:14Z",
+            "currentBodySha256": "13ca4f5d48ded2fd8b1aff2ee6b252989b2ef5b763aba05a330530de7c572919",
+            "rowsParsedFromCurrentBody": {
+                "MET": 10,
+                "MISSING": 1,
+                "PARTIAL": 1,
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "cad0feacce6723468fcfec80e0aa6b24dd64b2cd",
+            "baseSha": "6e51f90e7012f44b29fc45f1fd9158470ae251c7",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 423,
+            "commentId": 7329501934,
+            "createdAt": "2026-12-01T23:33:58Z",
+            "updatedAt": "2026-12-02T00:27:38Z",
+            "currentBodySha256": "5c0495260c4e4230fe7f0cb84f0195123cb88270d12bb9f8aa242122d9da0d8f",
+            "rowsParsedFromCurrentBody": {
+                "MET": 9,
+                "PARTIAL": 1,
+                "MISSING": 3
+            },
+            "currentHeadSha": "da7025f45dc20a463e17fcf3f3b66eee00025182",
+            "baseSha": "34840806b6fc1873ab6302b5a4affc86998ad35c",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 427,
+            "commentId": 7345168558,
+            "createdAt": "2026-12-02T12:19:27Z",
+            "updatedAt": "2026-12-02T12:31:32Z",
+            "currentBodySha256": "300845638def38ad9c689b4bdc1980745e7084c946af8280ffae74a469f19070",
+            "rowsParsedFromCurrentBody": {
+                "MET": 11,
+                "MISSING": 2
+            },
+            "currentHeadSha": "3e5442ca1e46f36d6e70a743c1b77b83dde035ed",
+            "baseSha": "bb5edd463b50e83e8439a9421a188061f1c1efac",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 429,
+            "commentId": 7347594048,
+            "createdAt": "2026-12-02T13:52:14Z",
+            "updatedAt": "2026-12-02T13:52:14Z",
+            "currentBodySha256": "92cc42c519921d4b899cfafe240584e4a8b8eec4e30ab97ed82909fd517a34b4",
+            "rowsParsedFromCurrentBody": {
+                "MET": 18,
+                "CHECK MANUALLY": 1
+            },
+            "currentHeadSha": "837f24dd59114228ed6741089d75a9077f3df377",
+            "baseSha": "7664fdc68c94c625daba0e8f3255aa6931deceea",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 432,
+            "commentId": 7363093967,
+            "createdAt": "2026-12-03T00:21:16Z",
+            "updatedAt": "2026-12-03T00:53:14Z",
+            "currentBodySha256": "9de334930d4dbcb72d4361cbf9379bf2b52b1834084b4354b5311e215a74f923",
+            "rowsParsedFromCurrentBody": {
+                "MET": 13,
+                "CHECK MANUALLY": 1,
+                "MISSING": 1
+            },
+            "currentHeadSha": "7342811936a382176b9fa83d19316233505d8cf4",
+            "baseSha": "c4c758a131f70b43f520de42e8c4b92b985702f6",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 435,
+            "commentId": 7364243282,
+            "createdAt": "2026-12-03T01:21:05Z",
+            "updatedAt": "2026-12-03T01:58:04Z",
+            "currentBodySha256": "b17b4eb15e5a60d11057b05c544ecd4401df0eeb181c4fd5ccba79a6ac02cafa",
+            "rowsParsedFromCurrentBody": {
+                "MET": 5,
+                "MISSING": 1
+            },
+            "currentHeadSha": "8c6786c8476c5285e093941893f9c3bc57c2d326",
+            "baseSha": "0234cd279f347d5e1ca3dc45982f10412375ac51",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 436,
+            "commentId": 7377139876,
+            "createdAt": "2026-12-03T11:45:33Z",
+            "updatedAt": "2026-12-03T14:40:42Z",
+            "currentBodySha256": "695a566ffaafcb82747e5394d9c95ed14eebf80266b19db1ad54167c6dccbd8a",
+            "rowsParsedFromCurrentBody": {
+                "MET": 5,
+                "CHECK MANUALLY": 1,
+                "MISSING": 1,
+                "PARTIAL": 3
+            },
+            "currentHeadSha": "3ade4de429c3e6f7a08123bc31b907cca0dd9f62",
+            "baseSha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 439,
+            "commentId": 7380638068,
+            "createdAt": "2026-12-03T13:56:41Z",
+            "updatedAt": "2026-12-03T14:23:25Z",
+            "currentBodySha256": "2ee98d6e08d913b427f0da468f04d89e1cd6afcc8bd41925b665ca7db58a0c27",
+            "rowsParsedFromCurrentBody": {
+                "MET": 9,
+                "PARTIAL": 2,
+                "CHECK MANUALLY": 3,
+                "MISSING": 1
+            },
+            "currentHeadSha": "a8629420d08d07a3a746bc24f1d740959128d505",
+            "baseSha": "07345df716e16e0079278cde9b67023d5c1e6462",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 443,
+            "commentId": 7383448141,
+            "createdAt": "2026-12-03T15:37:08Z",
+            "updatedAt": "2026-12-03T15:55:53Z",
+            "currentBodySha256": "a9ca332bf598fa2a50e3feb9c5dc982d26e26c5f253e216eff900e7295b8b0a8",
+            "rowsParsedFromCurrentBody": {
+                "MET": 6,
+                "MISSING": 2,
+                "CHECK MANUALLY": 1,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "57814da5e3a0fd608fed1367bb17299109896ca3",
+            "baseSha": "284aca491f377c0136e23724bcf0f8ee4401dba3",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 445,
+            "commentId": 7388605609,
+            "createdAt": "2026-12-03T18:44:30Z",
+            "updatedAt": "2026-12-03T18:59:51Z",
+            "currentBodySha256": "61fd70e203125e432a8b80d0b7bbd20fca80a2172caa173704c8b22bd7434ea3",
+            "rowsParsedFromCurrentBody": {
+                "MET": 13,
+                "CHECK MANUALLY": 1,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "a6ef9b9cb4b6d38b04405e0d8034d94f4d60ecae",
+            "baseSha": "fcadac197a7df19bbf47b45c647e5947d9ad8cbf",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 448,
+            "commentId": 7410543401,
+            "createdAt": "2026-12-04T11:46:41Z",
+            "updatedAt": "2026-12-04T15:21:14Z",
+            "currentBodySha256": "f80b64d499d8c17c44df05e5c50d8d67a917a224fbf8bd1f7777f50ab3c22c54",
+            "rowsParsedFromCurrentBody": {
+                "MET": 12,
+                "PARTIAL": 4,
+                "MISSING": 3,
+                "CHECK MANUALLY": 4
+            },
+            "currentHeadSha": "e88c56b5685900f1c867a8ac7b5804b869b865a4",
+            "baseSha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 454,
+            "commentId": 7398230692,
+            "createdAt": "2026-12-04T01:47:29Z",
+            "updatedAt": "2026-12-04T02:15:29Z",
+            "currentBodySha256": "089524c829ea2a1e4365a8804f5a32aa39760aa73b5a266395314bdb6d3b8904",
+            "rowsParsedFromCurrentBody": {
+                "MET": 14,
+                "CHECK MANUALLY": 3,
+                "MISSING": 1
+            },
+            "currentHeadSha": "b6475aebc69ef8cdd21cfad10559d8d391dc0c39",
+            "baseSha": "4dc9af045320f08dc99adf8ec293eb916469996a",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 461,
+            "commentId": 7412719422,
+            "createdAt": "2026-12-04T13:19:29Z",
+            "updatedAt": "2026-12-04T13:56:13Z",
+            "currentBodySha256": "36ba4f9df26cd95b5ea985e87ec0c2f35b99c0c144a4eae216c3699ee3bdd4d0",
+            "rowsParsedFromCurrentBody": {
+                "MET": 13,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "18e9b2c2fd2608e9028188e7e29d2124d8d4b0bf",
+            "baseSha": "ff679e9f6a8d33a5c2fe90c001d265c02b96a326",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 463,
+            "commentId": 7415184795,
+            "createdAt": "2026-12-04T15:00:13Z",
+            "updatedAt": "2026-12-04T15:21:53Z",
+            "currentBodySha256": "084f4f5ad723ad673824a59e4a1251f5fb59dc542b240f816288b08811c1f846",
+            "rowsParsedFromCurrentBody": {
+                "MET": 15,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "72611287d5ac59d33b9262bb14a977b15a93461b",
+            "baseSha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 464,
+            "commentId": 7416189323,
+            "createdAt": "2026-12-04T15:39:09Z",
+            "updatedAt": "2026-12-04T15:39:09Z",
+            "currentBodySha256": "4c305fabc69b4aa4c5720e293f1dba7e6dc63f0769c37169981a8e8ba7f4539d",
+            "rowsParsedFromCurrentBody": {
+                "MET": 7,
+                "PARTIAL": 6,
+                "MISSING": 3
+            },
+            "currentHeadSha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "baseSha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 464,
+            "commentId": 7416190601,
+            "createdAt": "2026-12-04T15:39:12Z",
+            "updatedAt": "2026-12-04T19:24:53Z",
+            "currentBodySha256": "45dd1b1f47291e9b43ed4be653f77db0e2f040cb941d3cb4e09d7f2b78a440bf",
+            "rowsParsedFromCurrentBody": {
+                "MET": 10,
+                "MISSING": 2,
+                "PARTIAL": 4
+            },
+            "currentHeadSha": "264cde8e4afc4dd6b365ffb1b39c9e880a40e60c",
+            "baseSha": "6599744ad0c71c9e56398e1f2ee5e9478ed04ded",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 465,
+            "commentId": 7418760548,
+            "createdAt": "2026-12-04T17:19:02Z",
+            "updatedAt": "2026-12-04T19:11:23Z",
+            "currentBodySha256": "a9d3e6d5afabd79244cb77360561884f3881940d98de3b0c1b72df8e9a46fd0c",
+            "rowsParsedFromCurrentBody": {
+                "MET": 16,
+                "PARTIAL": 1
+            },
+            "currentHeadSha": "f74e18e16eacd14dd7606ef332437d11ea894a5f",
+            "baseSha": "4b39e2000dd63ff09fd3862160fb1cbcfb7c201c",
+            "labels": "not adjudicated"
+        },
+        {
+            "repo": "vat-of-acid/shape-up-os",
+            "pr": 468,
+            "commentId": 7422227134,
+            "createdAt": "2026-12-04T19:40:30Z",
+            "updatedAt": "2026-12-04T19:40:30Z",
+            "currentBodySha256": "7e578ec35a9260d98e73e75aa4926c2ed3d640214c39e74d35d22dca4221526b",
+            "rowsParsedFromCurrentBody": {
+                "CHECK MANUALLY": 5
+            },
+            "currentHeadSha": "22f2c3ae51b25d922b4c6275030aadc16fddc28d",
+            "baseSha": "bc0afac72dd55588766860c418c0933c61962036",
+            "labels": "not adjudicated"
+        }
+    ]
+}
