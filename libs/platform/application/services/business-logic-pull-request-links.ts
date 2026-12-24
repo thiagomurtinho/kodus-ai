@@ -41,7 +41,10 @@ export function withPullRequestLinks(
                 },
                 request.platformType as PlatformType | undefined,
             )
-            .catch(() => ({ closing: [], crossReferencing: [] })));
+            .catch((): PullRequestLinkedIssues => ({
+                closing: [],
+                crossReferencing: [],
+            })));
     return {
         ...request,
         pullRequestLinks: {
