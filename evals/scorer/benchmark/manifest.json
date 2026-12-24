@@ -1,0 +1,64 @@
+{
+    "version": 1,
+    "frozen_at": "2026-12-23",
+    "contract": {
+        "issue": "https://github.com/thiagomurtinho/kodus-ai/issues/25",
+        "qa_sha256": "479938310b2f19ae3ca79bcc4cbc99dbd651950868959d5d321282a9bcf6d27d"
+    },
+    "harness_reference": {
+        "repo": "kodustech/kodus-ai",
+        "sha": "39b92b759e8c7e517ce7f10ed4dbef57f0af2c0a"
+    },
+    "classes": {
+        "historical_contaminated": "real review comments already answered in their pull requests",
+        "calibration": "seeded sets whose answer key has circulated",
+        "holdout": "unseen seeded cases; the answer key stays outside this repository",
+        "extras": "findings outside a seeded key, scored apart from recall once adjudicated",
+        "clean_controls": "changes where a right review publishes nothing"
+    },
+    "holdout_slot": {
+        "status": "not frozen",
+        "required": {
+            "seeded_defects": 12,
+            "clean_controls": 4
+        },
+        "case_fields": [
+            "id",
+            "input_sha256",
+            "answer_key_sha256"
+        ],
+        "answer_key": "outside this repository; only its SHA-256 is recorded here, before any tuning"
+    },
+    "external_benchmarks": {
+        "status": "not pinned",
+        "names": [
+            "ReviewBench",
+            "SWE-PRBench",
+            "ContextCRBench"
+        ],
+        "reason": "no revision was fetched or verified for this freeze"
+    },
+    "baseline": {
+        "status": "not_run",
+        "reason": "D10 not authorized",
+        "stages": null
+    },
+    "files": {
+        "corpus.json": "2772ccf38942174dc171c3987a3e3749e61218455086a4d798ae5ea593a24fef",
+        "labels.json": "dee27890ae48a877ce1b805c011283beb4716dbffe1aaea6becee7e4f99c86d1"
+    },
+    "denominators": {
+        "historical_contaminated": 116,
+        "calibration": 3,
+        "holdout": 0,
+        "extras": 0,
+        "clean_controls": 2,
+        "historical_pull_requests": 34,
+        "calibration_seeded_defects": 31,
+        "dispositions": {
+            "true": 0,
+            "refuted": 0,
+            "unresolved": 116
+        }
+    }
+}
